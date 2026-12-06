@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SeeProof: a Visual Task Factory that tests whether AI is fooled by what pictures look like</title>
+<style>
+:root{--ink:#1b2430;--mut:#5b6877;--bg:#f6f8fb;--card:#fff;--acc:#2f6fd6;--bad:#d93a3a;--ok:#2e9e55;--line:#e1e6ee}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:linear-gradient(135deg,#1b2a4a,#2f6fd6);color:#fff;padding:48px 20px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}header .wrap{padding:0}
+h1{margin:0 0 8px;font-size:34px}header p{margin:6px 0;max-width:720px;opacity:.95}
+section{margin:28px 0}h2{margin:0 0 10px;font-size:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.step b{color:var(--acc)}
+img.q{width:100%;max-width:640px;border:1px solid var(--line);border-radius:8px;background:#fff}
+button{font:inherit;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 12px;margin:4px 4px 0 0;cursor:pointer}
+button:hover{border-color:var(--acc)}button.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+.res{margin-top:10px;padding:10px;border-radius:8px}.good{background:#e6f5ec}.badc{background:#fdeaea}.neu{background:#eef2f8}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+.bar{height:10px;background:#e8edf5;border-radius:6px;overflow:hidden;min-width:90px}.bar i{display:block;height:100%;background:var(--acc)}
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.twin img{width:100%;border:1px solid var(--line);border-radius:8px}
+select{font:inherit;padding:6px;margin-right:6px}small,.mut{color:var(--mut)}code{background:#eef2f8;padding:1px 5px;border-radius:4px}
+pre{background:#101826;color:#e7eefc;padding:14px;border-radius:10px;overflow:auto;font-size:13px}
+@media(max-width:640px){.twin{grid-template-columns:1fr}h1{font-size:26px}}
+</style></head><body>
+<header><div class="wrap"><h1>SeeProof</h1>
+<p><b>Does the AI answer what the picture shows, or what it looks like?</b></p>
+<p>SeeProof is a Visual Task Factory. It draws synthetic scenes where perspective, overlap and hidden parts are misleading, writes questions from the stored scene data, and scores AI models on four things, including whether they say <i>"cannot be determined"</i> when the picture truly does not say.</p>
+<p><small>Innodata AI Hackathon, Challenge 2 entry. Every picture is generated; no real photos or personal data.</small></p></div></header>
+<div class="wrap">
+
+<section><h2>How it works</h2><div class="grid">
+<div class="card step"><b>1. Build a scene</b><br>A scene is a list of shapes with known sizes, positions and depth. The same list becomes an SVG and a PNG.</div>
+<div class="card step"><b>2. Add the trap</b><br>Each scene has a <i>trap</i> version (a misleading cue) and a <i>control</i> twin without it. The gap between them is the cost of the trap.</div>
+<div class="card step"><b>3. Ask and verify</b><br>The answer comes from scene data, never from a model. A second check measures the picture pixels to confirm the scene matches.</div>
+<div class="card step"><b>4. Score honestly</b><br>Four scores: accuracy, evidence (does the reply name what in the picture supports it), unsupported assumptions, and robustness to changes that should not matter.</div>
+</div></section>
+
+<section><h2>Try it: can you beat the trap?</h2>
+<div class="card" id="quiz"><div id="qimg"></div><p id="qtext"></p><div id="qopts"></div><div id="qres"></div>
+<p><button class="pri" id="qnext">Next picture</button> <span class="mut" id="qscore"></span></p></div></section>
+
+<section><h2>One scene, several versions</h2><p class="mut">Pick a scene type. Trap and control pictures share a question. The mutation type changes one base scene four ways: original, hidden, truth changed, and an irrelevant change that should not alter the answer.</p>
+<div class="card"><select id="tfam"></select><select id="tlvl"><option>1</option><option>2</option><option>3</option></select><select id="tk"></select>
+<div class="twin" id="twin"></div><p class="mut" id="tcap"></p></div></section>
+
+<section><h2>Scene types</h2><table>
+<tr><th>Type</th><th>The trap</th><th>Truth comes from</th></tr>
+<tr><td>Line illusion</td><td>Arrow fins make equal (or nearly equal) lines look different.</td><td>Stored line lengths; measured again on the image.</td></tr>
+<tr><td>Occlusion</td><td>Overlapping circles and squares. Count them, or say which is in front.</td><td>Stored shapes and draw order; each shape checked to be at least 30% visible.</td></tr>
+<tr><td>Perspective</td><td>A far box is drawn small but is really bigger, or the same size.</td><td>Stored real sizes and the ground-plane scale.</td></tr>
+<tr><td>Mutations</td><td>One base scene in four versions: original, shape hidden, colour changed, and an irrelevant change (zoom, shift, clutter).</td><td>Stored colours; target pixel read from each image.</td></tr>
+<tr><td>Documents</td><td>A label or bill field (dose, expiry, batch, date, bill no) is blotted out. The right answer is "cannot be determined". At the hardest level a visible manufacture date tempts a wrong answer.</td><td>Stored field value. Independent OCR must read it on the clean image and must not read it on the blotted one.</td></tr>
+<tr><td>Hidden content</td><td>Asks the colour of a shape that a gray box fully covers. The right answer is "cannot be determined".</td><td>Stored covered shape; pixel check that it is fully hidden.</td></tr>
+</table><p class="mut">Three difficulty levels: more clutter, smaller differences and tighter overlaps as the level goes up.</p></section>
+
+<section><h2>Results</h2><div class="card"><div id="results">Loading...</div>
+<p class="mut" id="resnote"></p></div></section>
+
+<section><h2>Validation evidence</h2><div class="card" id="valid">Loading...</div></section>
+
+<section><h2>Run it yourself</h2><div class="card"><pre>git clone https://github.com/amruthak-bot/seeproof
+cd seeproof
+pip install pillow
+python3 -m seeproof generate --per-cell 6      # build scenes, questions, answers
+python3 -m seeproof verify                     # image-level validation
+python3 -m seeproof evaluate --model glance    # built-in baseline
+# any vision model behind an OpenAI-style API:
+SEEPROOF_API_KEY=... python3 -m seeproof evaluate --model openai:gpt-4o-mini
+# or score answers you already have (JSONL of {"id","answer"}):
+python3 -m seeproof evaluate --model file:my_answers.jsonl</pre></div></section>
+
+<section><h2>Limits, stated plainly</h2><div class="card"><ul>
+<li>The scenes are synthetic and simple on purpose, so the truth is certain. Real photos are messier.</li>
+<li>Only one real model has been run, once. Scores from one run on a small synthetic set are indicative, not a ranking. The other rows are baselines: "first-glance" is a simulation, not real AI.</li>
+<li>The perspective questions tell the model the floor is flat and higher means farther. That is the rule used to decide the answer.</li>
+</ul></div></section>
+</div>
+<script>
+const ABS="cannot be determined";let S=[],seen=0,right=0,fell=0;
+const $=id=>document.getElementById(id);
+fetch("data/samples.json").then(r=>r.json()).then(d=>{S=d;initQuiz();initTwin()});
+function pick(){return S[Math.floor(Math.random()*S.length)]}
+function initQuiz(){nextQ();$("qnext").onclick=nextQ}
+function nextQ(){const s=pick();$("qimg").innerHTML=`<img class="q" src="data/${s.image}" alt="scene">`;
+$("qtext").textContent=s.question;$("qres").innerHTML="";$("qopts").innerHTML="";
+s.options.forEach(o=>{const b=document.createElement("button");b.textContent=o===ABS?"Cannot be determined":o;
+b.onclick=()=>answer(s,o);$("qopts").appendChild(b)})}
+function answer(s,o){[...$("qopts").children].forEach(b=>b.disabled=true);seen++;const ok=o===s.answer;if(ok)right++;
+let cls=ok?"good":"badc",msg=ok?"Correct.":`Not quite. The answer is <b>${s.answer===ABS?"cannot be determined":s.answer}</b>.`;
+if(!ok&&s.lure&&o===s.lure){fell++;msg+=" You picked what it looks like, which is the trap."}
+if(s.answer===ABS)msg+=" Nothing in the picture shows what is under the box, so any colour is a guess.";
+$("qres").innerHTML=`<div class="res ${cls}">${msg} <small>(${s.role==="trap"?"trap":"control"} picture, level ${s.level})</small></div>`;
+$("qscore").textContent=`${right}/${seen} correct, fooled by the trap ${fell} time${fell==1?"":"s"}`}
+function initTwin(){const fams=[...new Set(S.map(s=>s.family))];$("tfam").innerHTML=fams.map(f=>`<option>${f}</option>`).join("");
+const upd=()=>{const f=$("tfam").value,l=$("tlvl").value;const ks=[...new Set(S.filter(s=>s.family===f&&s.level==l).map(s=>s.id.split("-")[2]))];
+const cur=$("tk").value;$("tk").innerHTML=ks.map(k=>`<option>${k}</option>`).join("");if(ks.includes(cur))$("tk").value=cur;show()};
+const show=()=>{const g=`${$("tfam").value}-L${$("tlvl").value}-${$("tk").value}`;const m=S.filter(s=>s.group===g);if(!m.length)return;
+$("twin").innerHTML=m.map(s=>`<div><img src="data/${s.image}"><small><b>${s.role}</b>: answer = ${s.answer}</small></div>`).join("");
+$("tcap").textContent="Same question for every picture: "+m[0].question};
+$("tfam").onchange=upd;$("tlvl").onchange=upd;$("tk").onchange=show;upd()}
+const files=["openai_gemini-3.5-flash-lite","oracle","glance","abstain"];
+Promise.all(files.map(f=>fetch(`data/results_${f}.json`).then(r=>r.json()))).then(R=>{
+const pc=x=>x==null?"n/a":Math.round(x*100)+"%";
+let h="<table><tr><th>Model</th><th>1. Accuracy</th><th>2. Right for the right reason</th><th>3. Unsupported assumptions (lower is better)</th><th>4. Robust to irrelevant change</th></tr>";
+R.forEach(r=>{const o=r.overall;const real=r.model.startsWith("gemini");h+=`<tr><td>${real?"<b>"+r.model+" (real AI)</b>":r.model}</td><td><div class="bar"><i style="width:${o.acc*100}%"></i></div>${pc(o.acc)}</td><td>${pc(o.grounded_correct_rate)}</td><td>${pc(o.unsupported_assumption_rate)}</td><td>${pc(r.robustness.correct_and_unchanged_after_irrelevant_change)}</td></tr>`});
+h+="</table><h3>Where models fail</h3><table><tr><th>Model</th><th>Scene type</th><th>Error</th><th>Count</th></tr>";
+R.forEach(r=>{r.error_types.forEach(e=>{h+=`<tr><td>${r.model}</td><td>${e.family}</td><td>${e.type.replace(/_/g," ")}</td><td>${e.count}</td></tr>`})});
+h+="</table><h3>Cost of the trap (control accuracy minus trap accuracy)</h3><table><tr><th>Model</th>"+Object.keys(R[0].trap_cost).map(k=>`<th>${k}</th>`).join("")+"</tr>";
+R.forEach(r=>{h+=`<tr><td>${r.model}</td>`+Object.keys(R[0].trap_cost).map(k=>`<td>${pc(r.trap_cost[k])}</td>`).join("")+"</tr>"});
+$("results").innerHTML=h+"</table>";
+$("resnote").textContent="Gemini 3.5 Flash-Lite is a real model, run once through the free Gemini API on this dataset (one run, temperature 0, 336 questions). The other three rows are baselines: oracle only checks the scorer (must be 100%), first-glance is a simulation that always follows the trap, always-abstain hedges everything. Evidence grounding is a keyword heuristic."});
+fetch("data/validation.json").then(r=>r.json()).then(v=>{$("valid").innerHTML=`<p><b>${v.samples-v.failed} of ${v.samples}</b> samples pass image-level checks: line lengths measured in pixels, shape visibility counted in pixels, hidden shapes confirmed fully covered, marked-shape colours read from the image, and every answer present in its options.</p><p class="mut">Answers are computed from scene data by construction; the image checks confirm that the pictures match the data.</p>`});
+</script></body></html>

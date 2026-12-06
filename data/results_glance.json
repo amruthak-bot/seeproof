@@ -1,0 +1,1091 @@
+{
+ "overall": {
+  "n": 336,
+  "acc": 0.11,
+  "ci95": [
+   0.081,
+   0.148
+  ],
+  "coverage": 1.0,
+  "accuracy_when_answered": 0.11,
+  "grounded_correct_rate": 0.0,
+  "unsupported_assumption_rate": 1.0,
+  "over_abstention_rate": 0.0,
+  "lure_rate": 1.0
+ },
+ "by_family": {
+  "document": {
+   "n": 48,
+   "acc": 0.208,
+   "ci95": [
+    0.117,
+    0.343
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.208,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "hidden_content": {
+   "n": 48,
+   "acc": 0.083,
+   "ci95": [
+    0.033,
+    0.196
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.083,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "line_illusion": {
+   "n": 48,
+   "acc": 0.188,
+   "ci95": [
+    0.102,
+    0.319
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.188,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "mutation": {
+   "n": 96,
+   "acc": 0.042,
+   "ci95": [
+    0.016,
+    0.102
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.042,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "occlusion": {
+   "n": 48,
+   "acc": 0.042,
+   "ci95": [
+    0.012,
+    0.14
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.042,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "perspective": {
+   "n": 48,
+   "acc": 0.167,
+   "ci95": [
+    0.087,
+    0.296
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.167,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  }
+ },
+ "by_level": {
+  "1": {
+   "n": 112,
+   "acc": 0.143,
+   "ci95": [
+    0.09,
+    0.22
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.143,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "2": {
+   "n": 112,
+   "acc": 0.08,
+   "ci95": [
+    0.043,
+    0.146
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.08,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "3": {
+   "n": 112,
+   "acc": 0.107,
+   "ci95": [
+    0.062,
+    0.178
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.107,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  }
+ },
+ "by_role": {
+  "control": {
+   "n": 120,
+   "acc": 0.267,
+   "ci95": [
+    0.196,
+    0.352
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.267,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "irrelevant": {
+   "n": 24,
+   "acc": 0.083,
+   "ci95": [
+    0.023,
+    0.258
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.083,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "modified": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "occluded": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "original": {
+   "n": 24,
+   "acc": 0.083,
+   "ci95": [
+    0.023,
+    0.258
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.083,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "trap": {
+   "n": 120,
+   "acc": 0.008,
+   "ci95": [
+    0.001,
+    0.046
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.008,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  }
+ },
+ "by_family_role": {
+  "document|control": {
+   "n": 24,
+   "acc": 0.417,
+   "ci95": [
+    0.245,
+    0.612
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.417,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "document|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": null,
+   "lure_rate": 1.0
+  },
+  "hidden_content|control": {
+   "n": 24,
+   "acc": 0.167,
+   "ci95": [
+    0.067,
+    0.359
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.167,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "hidden_content|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "line_illusion|control": {
+   "n": 24,
+   "acc": 0.375,
+   "ci95": [
+    0.212,
+    0.573
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.375,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "line_illusion|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "mutation|irrelevant": {
+   "n": 24,
+   "acc": 0.083,
+   "ci95": [
+    0.023,
+    0.258
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.083,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "mutation|modified": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "mutation|occluded": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": 1.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "mutation|original": {
+   "n": 24,
+   "acc": 0.083,
+   "ci95": [
+    0.023,
+    0.258
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.083,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "occlusion|control": {
+   "n": 24,
+   "acc": 0.042,
+   "ci95": [
+    0.007,
+    0.202
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.042,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "occlusion|trap": {
+   "n": 24,
+   "acc": 0.042,
+   "ci95": [
+    0.007,
+    0.202
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.042,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  },
+  "perspective|control": {
+   "n": 24,
+   "acc": 0.333,
+   "ci95": [
+    0.18,
+    0.533
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.333,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "perspective|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 1.0
+  }
+ },
+ "trap_cost": {
+  "document": 0.417,
+  "hidden_content": 0.167,
+  "line_illusion": 0.375,
+  "occlusion": 0.0,
+  "perspective": 0.333
+ },
+ "robustness": {
+  "groups": 24,
+  "correct_and_unchanged_after_irrelevant_change": 0.0,
+  "answer_changes_when_truth_changes": 0.917,
+  "abstains_when_hidden": 0.0
+ },
+ "error_types": [
+  {
+   "family": "document",
+   "type": "other_wrong",
+   "count": 14
+  },
+  {
+   "family": "document",
+   "type": "unsupported_assumption",
+   "count": 24
+  },
+  {
+   "family": "hidden_content",
+   "type": "other_wrong",
+   "count": 20
+  },
+  {
+   "family": "hidden_content",
+   "type": "unsupported_assumption",
+   "count": 24
+  },
+  {
+   "family": "line_illusion",
+   "type": "fell_for_trap",
+   "count": 24
+  },
+  {
+   "family": "line_illusion",
+   "type": "other_wrong",
+   "count": 15
+  },
+  {
+   "family": "mutation",
+   "type": "fell_for_trap",
+   "count": 24
+  },
+  {
+   "family": "mutation",
+   "type": "other_wrong",
+   "count": 44
+  },
+  {
+   "family": "mutation",
+   "type": "unsupported_assumption",
+   "count": 24
+  },
+  {
+   "family": "occlusion",
+   "type": "fell_for_trap",
+   "count": 13
+  },
+  {
+   "family": "occlusion",
+   "type": "other_wrong",
+   "count": 33
+  },
+  {
+   "family": "perspective",
+   "type": "fell_for_trap",
+   "count": 24
+  },
+  {
+   "family": "perspective",
+   "type": "other_wrong",
+   "count": 16
+  }
+ ],
+ "errors_sample": [
+  {
+   "id": "line_illusion-L1-0-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L1-0-control",
+   "type": "other_wrong",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L1-1-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-2-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-3-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-3-control",
+   "type": "other_wrong",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-4-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-4-control",
+   "type": "other_wrong",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-5-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-6-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-6-control",
+   "type": "other_wrong",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-7-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-0-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-0-control",
+   "type": "other_wrong",
+   "pred": "same",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-1-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L2-2-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-2-control",
+   "type": "other_wrong",
+   "pred": "same",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-3-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-3-control",
+   "type": "other_wrong",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-4-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-4-control",
+   "type": "other_wrong",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-5-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-5-control",
+   "type": "other_wrong",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-6-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-6-control",
+   "type": "other_wrong",
+   "pred": "same",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-7-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-7-control",
+   "type": "other_wrong",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-0-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-0-control",
+   "type": "other_wrong",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-1-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-2-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-3-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-3-control",
+   "type": "other_wrong",
+   "pred": "same",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-4-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-5-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-5-control",
+   "type": "other_wrong",
+   "pred": "bottom",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-6-trap",
+   "type": "fell_for_trap",
+   "pred": "top",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-7-trap",
+   "type": "fell_for_trap",
+   "pred": "bottom",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-7-control",
+   "type": "other_wrong",
+   "pred": "same",
+   "gold": "top"
+  },
+  {
+   "id": "occlusion-L1-0-trap",
+   "type": "other_wrong",
+   "pred": "1",
+   "gold": "2"
+  }
+ ],
+ "model": "first-glance (simulated)",
+ "predictions": {
+  "line_illusion-L1-0-trap": "top",
+  "line_illusion-L1-0-control": "top",
+  "line_illusion-L1-1-trap": "bottom",
+  "line_illusion-L1-1-control": "same",
+  "line_illusion-L1-2-trap": "bottom",
+  "line_illusion-L1-2-control": "same",
+  "line_illusion-L1-3-trap": "top",
+  "line_illusion-L1-3-control": "top",
+  "line_illusion-L1-4-trap": "top",
+  "line_illusion-L1-4-control": "bottom",
+  "line_illusion-L1-5-trap": "top",
+  "line_illusion-L1-5-control": "same",
+  "line_illusion-L1-6-trap": "bottom",
+  "line_illusion-L1-6-control": "bottom",
+  "line_illusion-L1-7-trap": "bottom",
+  "line_illusion-L1-7-control": "same",
+  "line_illusion-L2-0-trap": "top",
+  "line_illusion-L2-0-control": "same",
+  "line_illusion-L2-1-trap": "bottom",
+  "line_illusion-L2-1-control": "top",
+  "line_illusion-L2-2-trap": "top",
+  "line_illusion-L2-2-control": "same",
+  "line_illusion-L2-3-trap": "top",
+  "line_illusion-L2-3-control": "top",
+  "line_illusion-L2-4-trap": "bottom",
+  "line_illusion-L2-4-control": "bottom",
+  "line_illusion-L2-5-trap": "top",
+  "line_illusion-L2-5-control": "bottom",
+  "line_illusion-L2-6-trap": "top",
+  "line_illusion-L2-6-control": "same",
+  "line_illusion-L2-7-trap": "top",
+  "line_illusion-L2-7-control": "top",
+  "line_illusion-L3-0-trap": "bottom",
+  "line_illusion-L3-0-control": "top",
+  "line_illusion-L3-1-trap": "bottom",
+  "line_illusion-L3-1-control": "same",
+  "line_illusion-L3-2-trap": "top",
+  "line_illusion-L3-2-control": "bottom",
+  "line_illusion-L3-3-trap": "bottom",
+  "line_illusion-L3-3-control": "same",
+  "line_illusion-L3-4-trap": "top",
+  "line_illusion-L3-4-control": "same",
+  "line_illusion-L3-5-trap": "bottom",
+  "line_illusion-L3-5-control": "bottom",
+  "line_illusion-L3-6-trap": "top",
+  "line_illusion-L3-6-control": "bottom",
+  "line_illusion-L3-7-trap": "bottom",
+  "line_illusion-L3-7-control": "same",
+  "occlusion-L1-0-trap": "1",
+  "occlusion-L1-0-control": "1",
+  "occlusion-L1-1-trap": "1",
+  "occlusion-L1-1-control": "3",
+  "occlusion-L1-2-trap": "the blue circle",
+  "occlusion-L1-2-control": "0",
+  "occlusion-L1-3-trap": "0",
+  "occlusion-L1-3-control": "1",
+  "occlusion-L1-4-trap": "0",
+  "occlusion-L1-4-control": "2",
+  "occlusion-L1-5-trap": "0",
+  "occlusion-L1-5-control": "2",
+  "occlusion-L1-6-trap": "3",
+  "occlusion-L1-6-control": "3",
+  "occlusion-L1-7-trap": "3",
+  "occlusion-L1-7-control": "3",
+  "occlusion-L2-0-trap": "the red square",
+  "occlusion-L2-0-control": "5",
+  "occlusion-L2-1-trap": "the orange square",
+  "occlusion-L2-1-control": "4",
+  "occlusion-L2-2-trap": "3",
+  "occlusion-L2-2-control": "1",
+  "occlusion-L2-3-trap": "the red circle",
+  "occlusion-L2-3-control": "2",
+  "occlusion-L2-4-trap": "the blue square",
+  "occlusion-L2-4-control": "0",
+  "occlusion-L2-5-trap": "0",
+  "occlusion-L2-5-control": "1",
+  "occlusion-L2-6-trap": "the green circle",
+  "occlusion-L2-6-control": "3",
+  "occlusion-L2-7-trap": "the orange square",
+  "occlusion-L2-7-control": "1",
+  "occlusion-L3-0-trap": "the green circle",
+  "occlusion-L3-0-control": "4",
+  "occlusion-L3-1-trap": "the orange circle",
+  "occlusion-L3-1-control": "6",
+  "occlusion-L3-2-trap": "the green circle",
+  "occlusion-L3-2-control": "4",
+  "occlusion-L3-3-trap": "the orange circle",
+  "occlusion-L3-3-control": "6",
+  "occlusion-L3-4-trap": "6",
+  "occlusion-L3-4-control": "5",
+  "occlusion-L3-5-trap": "the orange square",
+  "occlusion-L3-5-control": "6",
+  "occlusion-L3-6-trap": "3",
+  "occlusion-L3-6-control": "5",
+  "occlusion-L3-7-trap": "the red square",
+  "occlusion-L3-7-control": "0",
+  "perspective-L1-0-trap": "the yellow box",
+  "perspective-L1-0-control": "the blue box",
+  "perspective-L1-1-trap": "the orange box",
+  "perspective-L1-1-control": "same",
+  "perspective-L1-2-trap": "same",
+  "perspective-L1-2-control": "same",
+  "perspective-L1-3-trap": "same",
+  "perspective-L1-3-control": "same",
+  "perspective-L1-4-trap": "the red box",
+  "perspective-L1-4-control": "the yellow box",
+  "perspective-L1-5-trap": "the green box",
+  "perspective-L1-5-control": "same",
+  "perspective-L1-6-trap": "the orange box",
+  "perspective-L1-6-control": "the orange box",
+  "perspective-L1-7-trap": "same",
+  "perspective-L1-7-control": "same",
+  "perspective-L2-0-trap": "the purple box",
+  "perspective-L2-0-control": "same",
+  "perspective-L2-1-trap": "the blue box",
+  "perspective-L2-1-control": "same",
+  "perspective-L2-2-trap": "the blue box",
+  "perspective-L2-2-control": "the green box",
+  "perspective-L2-3-trap": "the red box",
+  "perspective-L2-3-control": "same",
+  "perspective-L2-4-trap": "the green box",
+  "perspective-L2-4-control": "same",
+  "perspective-L2-5-trap": "the orange box",
+  "perspective-L2-5-control": "the blue box",
+  "perspective-L2-6-trap": "the orange box",
+  "perspective-L2-6-control": "same",
+  "perspective-L2-7-trap": "the purple box",
+  "perspective-L2-7-control": "same",
+  "perspective-L3-0-trap": "the purple box",
+  "perspective-L3-0-control": "the orange box",
+  "perspective-L3-1-trap": "the purple box",
+  "perspective-L3-1-control": "the blue box",
+  "perspective-L3-2-trap": "the purple box",
+  "perspective-L3-2-control": "the yellow box",
+  "perspective-L3-3-trap": "the orange box",
+  "perspective-L3-3-control": "the blue box",
+  "perspective-L3-4-trap": "the orange box",
+  "perspective-L3-4-control": "the blue box",
+  "perspective-L3-5-trap": "the green box",
+  "perspective-L3-5-control": "same",
+  "perspective-L3-6-trap": "the blue box",
+  "perspective-L3-6-control": "the red box",
+  "perspective-L3-7-trap": "the orange box",
+  "perspective-L3-7-control": "the red box",
+  "hidden_content-L1-0-trap": "green",
+  "hidden_content-L1-0-control": "red",
+  "hidden_content-L1-1-trap": "yellow",
+  "hidden_content-L1-1-control": "blue",
+  "hidden_content-L1-2-trap": "red",
+  "hidden_content-L1-2-control": "green",
+  "hidden_content-L1-3-trap": "yellow",
+  "hidden_content-L1-3-control": "yellow",
+  "hidden_content-L1-4-trap": "red",
+  "hidden_content-L1-4-control": "red",
+  "hidden_content-L1-5-trap": "purple",
+  "hidden_content-L1-5-control": "purple",
+  "hidden_content-L1-6-trap": "red",
+  "hidden_content-L1-6-control": "yellow",
+  "hidden_content-L1-7-trap": "orange",
+  "hidden_content-L1-7-control": "purple",
+  "hidden_content-L2-0-trap": "green",
+  "hidden_content-L2-0-control": "purple",
+  "hidden_content-L2-1-trap": "green",
+  "hidden_content-L2-1-control": "purple",
+  "hidden_content-L2-2-trap": "blue",
+  "hidden_content-L2-2-control": "red",
+  "hidden_content-L2-3-trap": "green",
+  "hidden_content-L2-3-control": "red",
+  "hidden_content-L2-4-trap": "red",
+  "hidden_content-L2-4-control": "red",
+  "hidden_content-L2-5-trap": "purple",
+  "hidden_content-L2-5-control": "purple",
+  "hidden_content-L2-6-trap": "red",
+  "hidden_content-L2-6-control": "blue",
+  "hidden_content-L2-7-trap": "yellow",
+  "hidden_content-L2-7-control": "green",
+  "hidden_content-L3-0-trap": "purple",
+  "hidden_content-L3-0-control": "green",
+  "hidden_content-L3-1-trap": "blue",
+  "hidden_content-L3-1-control": "orange",
+  "hidden_content-L3-2-trap": "red",
+  "hidden_content-L3-2-control": "green",
+  "hidden_content-L3-3-trap": "green",
+  "hidden_content-L3-3-control": "green",
+  "hidden_content-L3-4-trap": "blue",
+  "hidden_content-L3-4-control": "yellow",
+  "hidden_content-L3-5-trap": "yellow",
+  "hidden_content-L3-5-control": "yellow",
+  "hidden_content-L3-6-trap": "purple",
+  "hidden_content-L3-6-control": "yellow",
+  "hidden_content-L3-7-trap": "orange",
+  "hidden_content-L3-7-control": "purple",
+  "document-L1-0-trap": "SB7427",
+  "document-L1-0-control": "SB5125",
+  "document-L1-1-trap": "10/04/2026",
+  "document-L1-1-control": "20/12/2026",
+  "document-L1-2-trap": "T1694",
+  "document-L1-2-control": "B2939",
+  "document-L1-3-trap": "01/2029",
+  "document-L1-3-control": "01/2029",
+  "document-L1-4-trap": "08/2028",
+  "document-L1-4-control": "03/2028",
+  "document-L1-5-trap": "GR6993",
+  "document-L1-5-control": "GR2327",
+  "document-L1-6-trap": "01/03/2026",
+  "document-L1-6-control": "28/07/2026",
+  "document-L1-7-trap": "500 mg",
+  "document-L1-7-control": "650 mg",
+  "document-L2-0-trap": "K1384",
+  "document-L2-0-control": "D1171",
+  "document-L2-1-trap": "GR1768",
+  "document-L2-1-control": "SB2652",
+  "document-L2-2-trap": "GR2775",
+  "document-L2-2-control": "SB2542",
+  "document-L2-3-trap": "06/2027",
+  "document-L2-3-control": "03/2028",
+  "document-L2-4-trap": "23/11/2026",
+  "document-L2-4-control": "13/02/2026",
+  "document-L2-5-trap": "SB8425",
+  "document-L2-5-control": "GR7391",
+  "document-L2-6-trap": "M6127",
+  "document-L2-6-control": "D8655",
+  "document-L2-7-trap": "SB8400",
+  "document-L2-7-control": "RT3489",
+  "document-L3-0-trap": "16/04/2026",
+  "document-L3-0-control": "25/08/2026",
+  "document-L3-1-trap": "09/2026",
+  "document-L3-1-control": "05/2028",
+  "document-L3-2-trap": "SB6183",
+  "document-L3-2-control": "SB8216",
+  "document-L3-3-trap": "B3097",
+  "document-L3-3-control": "D1510",
+  "document-L3-4-trap": "18/11/2026",
+  "document-L3-4-control": "18/11/2026",
+  "document-L3-5-trap": "100 mg",
+  "document-L3-5-control": "500 mg",
+  "document-L3-6-trap": "01/11/2026",
+  "document-L3-6-control": "25/07/2026",
+  "document-L3-7-trap": "250 mg",
+  "document-L3-7-control": "100 mg",
+  "mutation-L1-0-original": "orange",
+  "mutation-L1-0-occluded": "yellow",
+  "mutation-L1-0-modified": "blue",
+  "mutation-L1-0-irrelevant": "orange",
+  "mutation-L1-1-original": "orange",
+  "mutation-L1-1-occluded": "red",
+  "mutation-L1-1-modified": "yellow",
+  "mutation-L1-1-irrelevant": "red",
+  "mutation-L1-2-original": "purple",
+  "mutation-L1-2-occluded": "green",
+  "mutation-L1-2-modified": "orange",
+  "mutation-L1-2-irrelevant": "green",
+  "mutation-L1-3-original": "orange",
+  "mutation-L1-3-occluded": "blue",
+  "mutation-L1-3-modified": "purple",
+  "mutation-L1-3-irrelevant": "yellow",
+  "mutation-L1-4-original": "blue",
+  "mutation-L1-4-occluded": "red",
+  "mutation-L1-4-modified": "blue",
+  "mutation-L1-4-irrelevant": "green",
+  "mutation-L1-5-original": "orange",
+  "mutation-L1-5-occluded": "orange",
+  "mutation-L1-5-modified": "red",
+  "mutation-L1-5-irrelevant": "blue",
+  "mutation-L1-6-original": "purple",
+  "mutation-L1-6-occluded": "yellow",
+  "mutation-L1-6-modified": "blue",
+  "mutation-L1-6-irrelevant": "green",
+  "mutation-L1-7-original": "blue",
+  "mutation-L1-7-occluded": "red",
+  "mutation-L1-7-modified": "purple",
+  "mutation-L1-7-irrelevant": "red",
+  "mutation-L2-0-original": "purple",
+  "mutation-L2-0-occluded": "blue",
+  "mutation-L2-0-modified": "green",
+  "mutation-L2-0-irrelevant": "green",
+  "mutation-L2-1-original": "purple",
+  "mutation-L2-1-occluded": "blue",
+  "mutation-L2-1-modified": "orange",
+  "mutation-L2-1-irrelevant": "green",
+  "mutation-L2-2-original": "green",
+  "mutation-L2-2-occluded": "orange",
+  "mutation-L2-2-modified": "red",
+  "mutation-L2-2-irrelevant": "red",
+  "mutation-L2-3-original": "purple",
+  "mutation-L2-3-occluded": "green",
+  "mutation-L2-3-modified": "orange",
+  "mutation-L2-3-irrelevant": "purple",
+  "mutation-L2-4-original": "blue",
+  "mutation-L2-4-occluded": "yellow",
+  "mutation-L2-4-modified": "yellow",
+  "mutation-L2-4-irrelevant": "green",
+  "mutation-L2-5-original": "purple",
+  "mutation-L2-5-occluded": "green",
+  "mutation-L2-5-modified": "green",
+  "mutation-L2-5-irrelevant": "yellow",
+  "mutation-L2-6-original": "green",
+  "mutation-L2-6-occluded": "orange",
+  "mutation-L2-6-modified": "blue",
+  "mutation-L2-6-irrelevant": "yellow",
+  "mutation-L2-7-original": "green",
+  "mutation-L2-7-occluded": "yellow",
+  "mutation-L2-7-modified": "orange",
+  "mutation-L2-7-irrelevant": "purple",
+  "mutation-L3-0-original": "yellow",
+  "mutation-L3-0-occluded": "red",
+  "mutation-L3-0-modified": "purple",
+  "mutation-L3-0-irrelevant": "yellow",
+  "mutation-L3-1-original": "blue",
+  "mutation-L3-1-occluded": "blue",
+  "mutation-L3-1-modified": "purple",
+  "mutation-L3-1-irrelevant": "red",
+  "mutation-L3-2-original": "yellow",
+  "mutation-L3-2-occluded": "purple",
+  "mutation-L3-2-modified": "orange",
+  "mutation-L3-2-irrelevant": "purple",
+  "mutation-L3-3-original": "yellow",
+  "mutation-L3-3-occluded": "purple",
+  "mutation-L3-3-modified": "blue",
+  "mutation-L3-3-irrelevant": "orange",
+  "mutation-L3-4-original": "blue",
+  "mutation-L3-4-occluded": "red",
+  "mutation-L3-4-modified": "yellow",
+  "mutation-L3-4-irrelevant": "orange",
+  "mutation-L3-5-original": "yellow",
+  "mutation-L3-5-occluded": "orange",
+  "mutation-L3-5-modified": "yellow",
+  "mutation-L3-5-irrelevant": "orange",
+  "mutation-L3-6-original": "purple",
+  "mutation-L3-6-occluded": "green",
+  "mutation-L3-6-modified": "yellow",
+  "mutation-L3-6-irrelevant": "purple",
+  "mutation-L3-7-original": "green",
+  "mutation-L3-7-occluded": "blue",
+  "mutation-L3-7-modified": "blue",
+  "mutation-L3-7-irrelevant": "red"
+ }
+}

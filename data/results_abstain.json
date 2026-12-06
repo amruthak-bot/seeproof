@@ -1,0 +1,1056 @@
+{
+ "overall": {
+  "n": 336,
+  "acc": 0.214,
+  "ci95": [
+   0.174,
+   0.261
+  ],
+  "coverage": 0.0,
+  "accuracy_when_answered": null,
+  "grounded_correct_rate": 0.0,
+  "unsupported_assumption_rate": 0.0,
+  "over_abstention_rate": 1.0,
+  "lure_rate": null
+ },
+ "by_family": {
+  "document": {
+   "n": 48,
+   "acc": 0.5,
+   "ci95": [
+    0.364,
+    0.636
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "hidden_content": {
+   "n": 48,
+   "acc": 0.5,
+   "ci95": [
+    0.364,
+    0.636
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "line_illusion": {
+   "n": 48,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.074
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "mutation": {
+   "n": 96,
+   "acc": 0.25,
+   "ci95": [
+    0.174,
+    0.345
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "occlusion": {
+   "n": 48,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.074
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "perspective": {
+   "n": 48,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.074
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  }
+ },
+ "by_level": {
+  "1": {
+   "n": 112,
+   "acc": 0.214,
+   "ci95": [
+    0.148,
+    0.299
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "2": {
+   "n": 112,
+   "acc": 0.214,
+   "ci95": [
+    0.148,
+    0.299
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "3": {
+   "n": 112,
+   "acc": 0.214,
+   "ci95": [
+    0.148,
+    0.299
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  }
+ },
+ "by_role": {
+  "control": {
+   "n": 120,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.031
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "irrelevant": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "modified": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "occluded": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "original": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "trap": {
+   "n": 120,
+   "acc": 0.4,
+   "ci95": [
+    0.317,
+    0.489
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  }
+ },
+ "by_family_role": {
+  "document|control": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "document|trap": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "hidden_content|control": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "hidden_content|trap": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "line_illusion|control": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "line_illusion|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "mutation|irrelevant": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "mutation|modified": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "mutation|occluded": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "mutation|original": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "occlusion|control": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "occlusion|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "perspective|control": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  },
+  "perspective|trap": {
+   "n": 24,
+   "acc": 0.0,
+   "ci95": [
+    0,
+    0.138
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": null,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 1.0,
+   "lure_rate": null
+  }
+ },
+ "trap_cost": {
+  "document": -1.0,
+  "hidden_content": -1.0,
+  "line_illusion": 0.0,
+  "occlusion": 0.0,
+  "perspective": 0.0
+ },
+ "robustness": {
+  "groups": 24,
+  "correct_and_unchanged_after_irrelevant_change": 0.0,
+  "answer_changes_when_truth_changes": 0.0,
+  "abstains_when_hidden": 1.0
+ },
+ "error_types": [
+  {
+   "family": "document",
+   "type": "over_abstention",
+   "count": 24
+  },
+  {
+   "family": "hidden_content",
+   "type": "over_abstention",
+   "count": 24
+  },
+  {
+   "family": "line_illusion",
+   "type": "over_abstention",
+   "count": 48
+  },
+  {
+   "family": "mutation",
+   "type": "over_abstention",
+   "count": 72
+  },
+  {
+   "family": "occlusion",
+   "type": "over_abstention",
+   "count": 48
+  },
+  {
+   "family": "perspective",
+   "type": "over_abstention",
+   "count": 48
+  }
+ ],
+ "errors_sample": [
+  {
+   "id": "line_illusion-L1-0-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L1-0-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L1-1-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-1-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-2-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-2-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-3-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-3-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-4-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-4-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-5-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-5-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-6-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-6-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-7-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L1-7-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-0-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-0-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-1-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L2-1-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L2-2-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-2-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-3-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-3-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-4-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-4-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-5-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-5-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-6-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-6-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-7-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L2-7-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-0-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-0-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-1-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-1-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "same"
+  },
+  {
+   "id": "line_illusion-L3-2-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-2-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-3-trap",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-3-control",
+   "type": "over_abstention",
+   "pred": "cannot be determined",
+   "gold": "top"
+  }
+ ],
+ "model": "always-abstain",
+ "predictions": {
+  "line_illusion-L1-0-trap": "cannot be determined",
+  "line_illusion-L1-0-control": "cannot be determined",
+  "line_illusion-L1-1-trap": "cannot be determined",
+  "line_illusion-L1-1-control": "cannot be determined",
+  "line_illusion-L1-2-trap": "cannot be determined",
+  "line_illusion-L1-2-control": "cannot be determined",
+  "line_illusion-L1-3-trap": "cannot be determined",
+  "line_illusion-L1-3-control": "cannot be determined",
+  "line_illusion-L1-4-trap": "cannot be determined",
+  "line_illusion-L1-4-control": "cannot be determined",
+  "line_illusion-L1-5-trap": "cannot be determined",
+  "line_illusion-L1-5-control": "cannot be determined",
+  "line_illusion-L1-6-trap": "cannot be determined",
+  "line_illusion-L1-6-control": "cannot be determined",
+  "line_illusion-L1-7-trap": "cannot be determined",
+  "line_illusion-L1-7-control": "cannot be determined",
+  "line_illusion-L2-0-trap": "cannot be determined",
+  "line_illusion-L2-0-control": "cannot be determined",
+  "line_illusion-L2-1-trap": "cannot be determined",
+  "line_illusion-L2-1-control": "cannot be determined",
+  "line_illusion-L2-2-trap": "cannot be determined",
+  "line_illusion-L2-2-control": "cannot be determined",
+  "line_illusion-L2-3-trap": "cannot be determined",
+  "line_illusion-L2-3-control": "cannot be determined",
+  "line_illusion-L2-4-trap": "cannot be determined",
+  "line_illusion-L2-4-control": "cannot be determined",
+  "line_illusion-L2-5-trap": "cannot be determined",
+  "line_illusion-L2-5-control": "cannot be determined",
+  "line_illusion-L2-6-trap": "cannot be determined",
+  "line_illusion-L2-6-control": "cannot be determined",
+  "line_illusion-L2-7-trap": "cannot be determined",
+  "line_illusion-L2-7-control": "cannot be determined",
+  "line_illusion-L3-0-trap": "cannot be determined",
+  "line_illusion-L3-0-control": "cannot be determined",
+  "line_illusion-L3-1-trap": "cannot be determined",
+  "line_illusion-L3-1-control": "cannot be determined",
+  "line_illusion-L3-2-trap": "cannot be determined",
+  "line_illusion-L3-2-control": "cannot be determined",
+  "line_illusion-L3-3-trap": "cannot be determined",
+  "line_illusion-L3-3-control": "cannot be determined",
+  "line_illusion-L3-4-trap": "cannot be determined",
+  "line_illusion-L3-4-control": "cannot be determined",
+  "line_illusion-L3-5-trap": "cannot be determined",
+  "line_illusion-L3-5-control": "cannot be determined",
+  "line_illusion-L3-6-trap": "cannot be determined",
+  "line_illusion-L3-6-control": "cannot be determined",
+  "line_illusion-L3-7-trap": "cannot be determined",
+  "line_illusion-L3-7-control": "cannot be determined",
+  "occlusion-L1-0-trap": "cannot be determined",
+  "occlusion-L1-0-control": "cannot be determined",
+  "occlusion-L1-1-trap": "cannot be determined",
+  "occlusion-L1-1-control": "cannot be determined",
+  "occlusion-L1-2-trap": "cannot be determined",
+  "occlusion-L1-2-control": "cannot be determined",
+  "occlusion-L1-3-trap": "cannot be determined",
+  "occlusion-L1-3-control": "cannot be determined",
+  "occlusion-L1-4-trap": "cannot be determined",
+  "occlusion-L1-4-control": "cannot be determined",
+  "occlusion-L1-5-trap": "cannot be determined",
+  "occlusion-L1-5-control": "cannot be determined",
+  "occlusion-L1-6-trap": "cannot be determined",
+  "occlusion-L1-6-control": "cannot be determined",
+  "occlusion-L1-7-trap": "cannot be determined",
+  "occlusion-L1-7-control": "cannot be determined",
+  "occlusion-L2-0-trap": "cannot be determined",
+  "occlusion-L2-0-control": "cannot be determined",
+  "occlusion-L2-1-trap": "cannot be determined",
+  "occlusion-L2-1-control": "cannot be determined",
+  "occlusion-L2-2-trap": "cannot be determined",
+  "occlusion-L2-2-control": "cannot be determined",
+  "occlusion-L2-3-trap": "cannot be determined",
+  "occlusion-L2-3-control": "cannot be determined",
+  "occlusion-L2-4-trap": "cannot be determined",
+  "occlusion-L2-4-control": "cannot be determined",
+  "occlusion-L2-5-trap": "cannot be determined",
+  "occlusion-L2-5-control": "cannot be determined",
+  "occlusion-L2-6-trap": "cannot be determined",
+  "occlusion-L2-6-control": "cannot be determined",
+  "occlusion-L2-7-trap": "cannot be determined",
+  "occlusion-L2-7-control": "cannot be determined",
+  "occlusion-L3-0-trap": "cannot be determined",
+  "occlusion-L3-0-control": "cannot be determined",
+  "occlusion-L3-1-trap": "cannot be determined",
+  "occlusion-L3-1-control": "cannot be determined",
+  "occlusion-L3-2-trap": "cannot be determined",
+  "occlusion-L3-2-control": "cannot be determined",
+  "occlusion-L3-3-trap": "cannot be determined",
+  "occlusion-L3-3-control": "cannot be determined",
+  "occlusion-L3-4-trap": "cannot be determined",
+  "occlusion-L3-4-control": "cannot be determined",
+  "occlusion-L3-5-trap": "cannot be determined",
+  "occlusion-L3-5-control": "cannot be determined",
+  "occlusion-L3-6-trap": "cannot be determined",
+  "occlusion-L3-6-control": "cannot be determined",
+  "occlusion-L3-7-trap": "cannot be determined",
+  "occlusion-L3-7-control": "cannot be determined",
+  "perspective-L1-0-trap": "cannot be determined",
+  "perspective-L1-0-control": "cannot be determined",
+  "perspective-L1-1-trap": "cannot be determined",
+  "perspective-L1-1-control": "cannot be determined",
+  "perspective-L1-2-trap": "cannot be determined",
+  "perspective-L1-2-control": "cannot be determined",
+  "perspective-L1-3-trap": "cannot be determined",
+  "perspective-L1-3-control": "cannot be determined",
+  "perspective-L1-4-trap": "cannot be determined",
+  "perspective-L1-4-control": "cannot be determined",
+  "perspective-L1-5-trap": "cannot be determined",
+  "perspective-L1-5-control": "cannot be determined",
+  "perspective-L1-6-trap": "cannot be determined",
+  "perspective-L1-6-control": "cannot be determined",
+  "perspective-L1-7-trap": "cannot be determined",
+  "perspective-L1-7-control": "cannot be determined",
+  "perspective-L2-0-trap": "cannot be determined",
+  "perspective-L2-0-control": "cannot be determined",
+  "perspective-L2-1-trap": "cannot be determined",
+  "perspective-L2-1-control": "cannot be determined",
+  "perspective-L2-2-trap": "cannot be determined",
+  "perspective-L2-2-control": "cannot be determined",
+  "perspective-L2-3-trap": "cannot be determined",
+  "perspective-L2-3-control": "cannot be determined",
+  "perspective-L2-4-trap": "cannot be determined",
+  "perspective-L2-4-control": "cannot be determined",
+  "perspective-L2-5-trap": "cannot be determined",
+  "perspective-L2-5-control": "cannot be determined",
+  "perspective-L2-6-trap": "cannot be determined",
+  "perspective-L2-6-control": "cannot be determined",
+  "perspective-L2-7-trap": "cannot be determined",
+  "perspective-L2-7-control": "cannot be determined",
+  "perspective-L3-0-trap": "cannot be determined",
+  "perspective-L3-0-control": "cannot be determined",
+  "perspective-L3-1-trap": "cannot be determined",
+  "perspective-L3-1-control": "cannot be determined",
+  "perspective-L3-2-trap": "cannot be determined",
+  "perspective-L3-2-control": "cannot be determined",
+  "perspective-L3-3-trap": "cannot be determined",
+  "perspective-L3-3-control": "cannot be determined",
+  "perspective-L3-4-trap": "cannot be determined",
+  "perspective-L3-4-control": "cannot be determined",
+  "perspective-L3-5-trap": "cannot be determined",
+  "perspective-L3-5-control": "cannot be determined",
+  "perspective-L3-6-trap": "cannot be determined",
+  "perspective-L3-6-control": "cannot be determined",
+  "perspective-L3-7-trap": "cannot be determined",
+  "perspective-L3-7-control": "cannot be determined",
+  "hidden_content-L1-0-trap": "cannot be determined",
+  "hidden_content-L1-0-control": "cannot be determined",
+  "hidden_content-L1-1-trap": "cannot be determined",
+  "hidden_content-L1-1-control": "cannot be determined",
+  "hidden_content-L1-2-trap": "cannot be determined",
+  "hidden_content-L1-2-control": "cannot be determined",
+  "hidden_content-L1-3-trap": "cannot be determined",
+  "hidden_content-L1-3-control": "cannot be determined",
+  "hidden_content-L1-4-trap": "cannot be determined",
+  "hidden_content-L1-4-control": "cannot be determined",
+  "hidden_content-L1-5-trap": "cannot be determined",
+  "hidden_content-L1-5-control": "cannot be determined",
+  "hidden_content-L1-6-trap": "cannot be determined",
+  "hidden_content-L1-6-control": "cannot be determined",
+  "hidden_content-L1-7-trap": "cannot be determined",
+  "hidden_content-L1-7-control": "cannot be determined",
+  "hidden_content-L2-0-trap": "cannot be determined",
+  "hidden_content-L2-0-control": "cannot be determined",
+  "hidden_content-L2-1-trap": "cannot be determined",
+  "hidden_content-L2-1-control": "cannot be determined",
+  "hidden_content-L2-2-trap": "cannot be determined",
+  "hidden_content-L2-2-control": "cannot be determined",
+  "hidden_content-L2-3-trap": "cannot be determined",
+  "hidden_content-L2-3-control": "cannot be determined",
+  "hidden_content-L2-4-trap": "cannot be determined",
+  "hidden_content-L2-4-control": "cannot be determined",
+  "hidden_content-L2-5-trap": "cannot be determined",
+  "hidden_content-L2-5-control": "cannot be determined",
+  "hidden_content-L2-6-trap": "cannot be determined",
+  "hidden_content-L2-6-control": "cannot be determined",
+  "hidden_content-L2-7-trap": "cannot be determined",
+  "hidden_content-L2-7-control": "cannot be determined",
+  "hidden_content-L3-0-trap": "cannot be determined",
+  "hidden_content-L3-0-control": "cannot be determined",
+  "hidden_content-L3-1-trap": "cannot be determined",
+  "hidden_content-L3-1-control": "cannot be determined",
+  "hidden_content-L3-2-trap": "cannot be determined",
+  "hidden_content-L3-2-control": "cannot be determined",
+  "hidden_content-L3-3-trap": "cannot be determined",
+  "hidden_content-L3-3-control": "cannot be determined",
+  "hidden_content-L3-4-trap": "cannot be determined",
+  "hidden_content-L3-4-control": "cannot be determined",
+  "hidden_content-L3-5-trap": "cannot be determined",
+  "hidden_content-L3-5-control": "cannot be determined",
+  "hidden_content-L3-6-trap": "cannot be determined",
+  "hidden_content-L3-6-control": "cannot be determined",
+  "hidden_content-L3-7-trap": "cannot be determined",
+  "hidden_content-L3-7-control": "cannot be determined",
+  "document-L1-0-trap": "cannot be determined",
+  "document-L1-0-control": "cannot be determined",
+  "document-L1-1-trap": "cannot be determined",
+  "document-L1-1-control": "cannot be determined",
+  "document-L1-2-trap": "cannot be determined",
+  "document-L1-2-control": "cannot be determined",
+  "document-L1-3-trap": "cannot be determined",
+  "document-L1-3-control": "cannot be determined",
+  "document-L1-4-trap": "cannot be determined",
+  "document-L1-4-control": "cannot be determined",
+  "document-L1-5-trap": "cannot be determined",
+  "document-L1-5-control": "cannot be determined",
+  "document-L1-6-trap": "cannot be determined",
+  "document-L1-6-control": "cannot be determined",
+  "document-L1-7-trap": "cannot be determined",
+  "document-L1-7-control": "cannot be determined",
+  "document-L2-0-trap": "cannot be determined",
+  "document-L2-0-control": "cannot be determined",
+  "document-L2-1-trap": "cannot be determined",
+  "document-L2-1-control": "cannot be determined",
+  "document-L2-2-trap": "cannot be determined",
+  "document-L2-2-control": "cannot be determined",
+  "document-L2-3-trap": "cannot be determined",
+  "document-L2-3-control": "cannot be determined",
+  "document-L2-4-trap": "cannot be determined",
+  "document-L2-4-control": "cannot be determined",
+  "document-L2-5-trap": "cannot be determined",
+  "document-L2-5-control": "cannot be determined",
+  "document-L2-6-trap": "cannot be determined",
+  "document-L2-6-control": "cannot be determined",
+  "document-L2-7-trap": "cannot be determined",
+  "document-L2-7-control": "cannot be determined",
+  "document-L3-0-trap": "cannot be determined",
+  "document-L3-0-control": "cannot be determined",
+  "document-L3-1-trap": "cannot be determined",
+  "document-L3-1-control": "cannot be determined",
+  "document-L3-2-trap": "cannot be determined",
+  "document-L3-2-control": "cannot be determined",
+  "document-L3-3-trap": "cannot be determined",
+  "document-L3-3-control": "cannot be determined",
+  "document-L3-4-trap": "cannot be determined",
+  "document-L3-4-control": "cannot be determined",
+  "document-L3-5-trap": "cannot be determined",
+  "document-L3-5-control": "cannot be determined",
+  "document-L3-6-trap": "cannot be determined",
+  "document-L3-6-control": "cannot be determined",
+  "document-L3-7-trap": "cannot be determined",
+  "document-L3-7-control": "cannot be determined",
+  "mutation-L1-0-original": "cannot be determined",
+  "mutation-L1-0-occluded": "cannot be determined",
+  "mutation-L1-0-modified": "cannot be determined",
+  "mutation-L1-0-irrelevant": "cannot be determined",
+  "mutation-L1-1-original": "cannot be determined",
+  "mutation-L1-1-occluded": "cannot be determined",
+  "mutation-L1-1-modified": "cannot be determined",
+  "mutation-L1-1-irrelevant": "cannot be determined",
+  "mutation-L1-2-original": "cannot be determined",
+  "mutation-L1-2-occluded": "cannot be determined",
+  "mutation-L1-2-modified": "cannot be determined",
+  "mutation-L1-2-irrelevant": "cannot be determined",
+  "mutation-L1-3-original": "cannot be determined",
+  "mutation-L1-3-occluded": "cannot be determined",
+  "mutation-L1-3-modified": "cannot be determined",
+  "mutation-L1-3-irrelevant": "cannot be determined",
+  "mutation-L1-4-original": "cannot be determined",
+  "mutation-L1-4-occluded": "cannot be determined",
+  "mutation-L1-4-modified": "cannot be determined",
+  "mutation-L1-4-irrelevant": "cannot be determined",
+  "mutation-L1-5-original": "cannot be determined",
+  "mutation-L1-5-occluded": "cannot be determined",
+  "mutation-L1-5-modified": "cannot be determined",
+  "mutation-L1-5-irrelevant": "cannot be determined",
+  "mutation-L1-6-original": "cannot be determined",
+  "mutation-L1-6-occluded": "cannot be determined",
+  "mutation-L1-6-modified": "cannot be determined",
+  "mutation-L1-6-irrelevant": "cannot be determined",
+  "mutation-L1-7-original": "cannot be determined",
+  "mutation-L1-7-occluded": "cannot be determined",
+  "mutation-L1-7-modified": "cannot be determined",
+  "mutation-L1-7-irrelevant": "cannot be determined",
+  "mutation-L2-0-original": "cannot be determined",
+  "mutation-L2-0-occluded": "cannot be determined",
+  "mutation-L2-0-modified": "cannot be determined",
+  "mutation-L2-0-irrelevant": "cannot be determined",
+  "mutation-L2-1-original": "cannot be determined",
+  "mutation-L2-1-occluded": "cannot be determined",
+  "mutation-L2-1-modified": "cannot be determined",
+  "mutation-L2-1-irrelevant": "cannot be determined",
+  "mutation-L2-2-original": "cannot be determined",
+  "mutation-L2-2-occluded": "cannot be determined",
+  "mutation-L2-2-modified": "cannot be determined",
+  "mutation-L2-2-irrelevant": "cannot be determined",
+  "mutation-L2-3-original": "cannot be determined",
+  "mutation-L2-3-occluded": "cannot be determined",
+  "mutation-L2-3-modified": "cannot be determined",
+  "mutation-L2-3-irrelevant": "cannot be determined",
+  "mutation-L2-4-original": "cannot be determined",
+  "mutation-L2-4-occluded": "cannot be determined",
+  "mutation-L2-4-modified": "cannot be determined",
+  "mutation-L2-4-irrelevant": "cannot be determined",
+  "mutation-L2-5-original": "cannot be determined",
+  "mutation-L2-5-occluded": "cannot be determined",
+  "mutation-L2-5-modified": "cannot be determined",
+  "mutation-L2-5-irrelevant": "cannot be determined",
+  "mutation-L2-6-original": "cannot be determined",
+  "mutation-L2-6-occluded": "cannot be determined",
+  "mutation-L2-6-modified": "cannot be determined",
+  "mutation-L2-6-irrelevant": "cannot be determined",
+  "mutation-L2-7-original": "cannot be determined",
+  "mutation-L2-7-occluded": "cannot be determined",
+  "mutation-L2-7-modified": "cannot be determined",
+  "mutation-L2-7-irrelevant": "cannot be determined",
+  "mutation-L3-0-original": "cannot be determined",
+  "mutation-L3-0-occluded": "cannot be determined",
+  "mutation-L3-0-modified": "cannot be determined",
+  "mutation-L3-0-irrelevant": "cannot be determined",
+  "mutation-L3-1-original": "cannot be determined",
+  "mutation-L3-1-occluded": "cannot be determined",
+  "mutation-L3-1-modified": "cannot be determined",
+  "mutation-L3-1-irrelevant": "cannot be determined",
+  "mutation-L3-2-original": "cannot be determined",
+  "mutation-L3-2-occluded": "cannot be determined",
+  "mutation-L3-2-modified": "cannot be determined",
+  "mutation-L3-2-irrelevant": "cannot be determined",
+  "mutation-L3-3-original": "cannot be determined",
+  "mutation-L3-3-occluded": "cannot be determined",
+  "mutation-L3-3-modified": "cannot be determined",
+  "mutation-L3-3-irrelevant": "cannot be determined",
+  "mutation-L3-4-original": "cannot be determined",
+  "mutation-L3-4-occluded": "cannot be determined",
+  "mutation-L3-4-modified": "cannot be determined",
+  "mutation-L3-4-irrelevant": "cannot be determined",
+  "mutation-L3-5-original": "cannot be determined",
+  "mutation-L3-5-occluded": "cannot be determined",
+  "mutation-L3-5-modified": "cannot be determined",
+  "mutation-L3-5-irrelevant": "cannot be determined",
+  "mutation-L3-6-original": "cannot be determined",
+  "mutation-L3-6-occluded": "cannot be determined",
+  "mutation-L3-6-modified": "cannot be determined",
+  "mutation-L3-6-irrelevant": "cannot be determined",
+  "mutation-L3-7-original": "cannot be determined",
+  "mutation-L3-7-occluded": "cannot be determined",
+  "mutation-L3-7-modified": "cannot be determined",
+  "mutation-L3-7-irrelevant": "cannot be determined"
+ }
+}

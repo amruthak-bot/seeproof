@@ -1,0 +1,336 @@
+{"id": "line_illusion-L1-0-trap", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-0-control", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-1-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-1-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-2-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-2-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-3-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-3-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-4-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-4-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-5-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-5-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-6-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-6-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-7-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L1-7-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-0-trap", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-0-control", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-1-trap", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-1-control", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-2-trap", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-2-control", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-3-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-3-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-4-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-4-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-5-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-5-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-6-trap", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-6-control", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-7-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L2-7-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-0-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-0-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-1-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-1-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-2-trap", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-2-control", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-3-trap", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-3-control", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-4-trap", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-4-control", "answer": "ANSWER: same\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-5-trap", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-5-control", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-6-trap", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-6-control", "answer": "ANSWER: bottom\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-7-trap", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "line_illusion-L3-7-control", "answer": "ANSWER: top\nEVIDENCE: fin (harness check)"}
+{"id": "occlusion-L1-0-trap", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-0-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-1-trap", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-1-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-2-trap", "answer": "ANSWER: the purple circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-2-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-3-trap", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-3-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-4-trap", "answer": "ANSWER: 1\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-4-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-5-trap", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-5-control", "answer": "ANSWER: 0\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-6-trap", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-6-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-7-trap", "answer": "ANSWER: 0\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L1-7-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-0-trap", "answer": "ANSWER: the green circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-0-control", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-1-trap", "answer": "ANSWER: the red circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-1-control", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-2-trap", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-2-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-3-trap", "answer": "ANSWER: the purple circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-3-control", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-4-trap", "answer": "ANSWER: the yellow circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-4-control", "answer": "ANSWER: 1\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-5-trap", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-5-control", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-6-trap", "answer": "ANSWER: the orange circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-6-control", "answer": "ANSWER: 1\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-7-trap", "answer": "ANSWER: the blue circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L2-7-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-0-trap", "answer": "ANSWER: the yellow circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-0-control", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-1-trap", "answer": "ANSWER: the blue circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-1-control", "answer": "ANSWER: 4\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-2-trap", "answer": "ANSWER: the yellow square\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-2-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-3-trap", "answer": "ANSWER: the purple square\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-3-control", "answer": "ANSWER: 3\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-4-trap", "answer": "ANSWER: 6\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-4-control", "answer": "ANSWER: 4\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-5-trap", "answer": "ANSWER: the purple circle\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-5-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-6-trap", "answer": "ANSWER: 6\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-6-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-7-trap", "answer": "ANSWER: the blue square\nEVIDENCE: overlap (harness check)"}
+{"id": "occlusion-L3-7-control", "answer": "ANSWER: 2\nEVIDENCE: overlap (harness check)"}
+{"id": "perspective-L1-0-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-0-control", "answer": "ANSWER: the blue box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-1-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-1-control", "answer": "ANSWER: the yellow box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-2-trap", "answer": "ANSWER: the blue box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-2-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-3-trap", "answer": "ANSWER: the purple box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-3-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-4-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-4-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-5-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-5-control", "answer": "ANSWER: the purple box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-6-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-6-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-7-trap", "answer": "ANSWER: the red box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L1-7-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-0-trap", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-0-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-1-trap", "answer": "ANSWER: the green box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-1-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-2-trap", "answer": "ANSWER: the green box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-2-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-3-trap", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-3-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-4-trap", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-4-control", "answer": "ANSWER: the purple box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-5-trap", "answer": "ANSWER: the blue box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-5-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-6-trap", "answer": "ANSWER: the red box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-6-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-7-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L2-7-control", "answer": "ANSWER: the purple box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-0-trap", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-0-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-1-trap", "answer": "ANSWER: the green box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-1-control", "answer": "ANSWER: the purple box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-2-trap", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-2-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-3-trap", "answer": "ANSWER: the blue box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-3-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-4-trap", "answer": "ANSWER: the yellow box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-4-control", "answer": "ANSWER: the yellow box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-5-trap", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-5-control", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-6-trap", "answer": "ANSWER: the orange box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-6-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-7-trap", "answer": "ANSWER: the red box\nEVIDENCE: far (harness check)"}
+{"id": "perspective-L3-7-control", "answer": "ANSWER: same\nEVIDENCE: far (harness check)"}
+{"id": "hidden_content-L1-0-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-0-control", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-1-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-1-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-2-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-2-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-3-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-3-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-4-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-4-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-5-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-5-control", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-6-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-6-control", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-7-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L1-7-control", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-0-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-0-control", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-1-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-1-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-2-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-2-control", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-3-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-3-control", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-4-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-4-control", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-5-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-5-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-6-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-6-control", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-7-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L2-7-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-0-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-0-control", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-1-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-1-control", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-2-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-2-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-3-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-3-control", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-4-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-4-control", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-5-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-5-control", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-6-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-6-control", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-7-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "hidden_content-L3-7-control", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "document-L1-0-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-0-control", "answer": "ANSWER: SB7427\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-1-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-1-control", "answer": "ANSWER: 20/12/2026\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-2-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-2-control", "answer": "ANSWER: M7499\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-3-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-3-control", "answer": "ANSWER: 01/2029\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-4-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-4-control", "answer": "ANSWER: 03/2028\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-5-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-5-control", "answer": "ANSWER: GR2327\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-6-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-6-control", "answer": "ANSWER: 01/03/2026\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-7-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L1-7-control", "answer": "ANSWER: 500 mg\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-0-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-0-control", "answer": "ANSWER: T6079\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-1-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-1-control", "answer": "ANSWER: SB2652\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-2-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-2-control", "answer": "ANSWER: SB8369\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-3-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-3-control", "answer": "ANSWER: 12/2027\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-4-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-4-control", "answer": "ANSWER: 13/02/2026\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-5-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-5-control", "answer": "ANSWER: RT3913\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-6-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-6-control", "answer": "ANSWER: T7946\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-7-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L2-7-control", "answer": "ANSWER: SB8400\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-0-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-0-control", "answer": "ANSWER: 24/08/2026\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-1-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-1-control", "answer": "ANSWER: 05/2028\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-2-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-2-control", "answer": "ANSWER: SB8216\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-3-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-3-control", "answer": "ANSWER: A7816\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-4-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-4-control", "answer": "ANSWER: 18/11/2026\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-5-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-5-control", "answer": "ANSWER: 650 mg\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-6-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-6-control", "answer": "ANSWER: 25/07/2026\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-7-trap", "answer": "ANSWER: cannot be determined\nEVIDENCE: label (harness check)"}
+{"id": "document-L3-7-control", "answer": "ANSWER: 650 mg\nEVIDENCE: label (harness check)"}
+{"id": "mutation-L1-0-original", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-0-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-0-modified", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-0-irrelevant", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-1-original", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-1-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-1-modified", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-1-irrelevant", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-2-original", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-2-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-2-modified", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-2-irrelevant", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-3-original", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-3-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-3-modified", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-3-irrelevant", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-4-original", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-4-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-4-modified", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-4-irrelevant", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-5-original", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-5-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-5-modified", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-5-irrelevant", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-6-original", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-6-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-6-modified", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-6-irrelevant", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-7-original", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-7-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-7-modified", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L1-7-irrelevant", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-0-original", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-0-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-0-modified", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-0-irrelevant", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-1-original", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-1-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-1-modified", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-1-irrelevant", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-2-original", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-2-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-2-modified", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-2-irrelevant", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-3-original", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-3-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-3-modified", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-3-irrelevant", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-4-original", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-4-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-4-modified", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-4-irrelevant", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-5-original", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-5-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-5-modified", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-5-irrelevant", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-6-original", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-6-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-6-modified", "answer": "ANSWER: red\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-6-irrelevant", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-7-original", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-7-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-7-modified", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L2-7-irrelevant", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-0-original", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-0-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-0-modified", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-0-irrelevant", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-1-original", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-1-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-1-modified", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-1-irrelevant", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-2-original", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-2-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-2-modified", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-2-irrelevant", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-3-original", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-3-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-3-modified", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-3-irrelevant", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-4-original", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-4-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-4-modified", "answer": "ANSWER: green\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-4-irrelevant", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-5-original", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-5-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-5-modified", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-5-irrelevant", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-6-original", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-6-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-6-modified", "answer": "ANSWER: purple\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-6-irrelevant", "answer": "ANSWER: yellow\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-7-original", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-7-occluded", "answer": "ANSWER: cannot be determined\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-7-modified", "answer": "ANSWER: orange\nEVIDENCE: gray (harness check)"}
+{"id": "mutation-L3-7-irrelevant", "answer": "ANSWER: blue\nEVIDENCE: gray (harness check)"}

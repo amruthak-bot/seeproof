@@ -1,0 +1,336 @@
+{"id": "line_illusion-L1-0-trap", "answer": "top"}
+{"id": "line_illusion-L1-0-control", "answer": "top"}
+{"id": "line_illusion-L1-1-trap", "answer": "bottom"}
+{"id": "line_illusion-L1-1-control", "answer": "same"}
+{"id": "line_illusion-L1-2-trap", "answer": "bottom"}
+{"id": "line_illusion-L1-2-control", "answer": "same"}
+{"id": "line_illusion-L1-3-trap", "answer": "top"}
+{"id": "line_illusion-L1-3-control", "answer": "top"}
+{"id": "line_illusion-L1-4-trap", "answer": "top"}
+{"id": "line_illusion-L1-4-control", "answer": "bottom"}
+{"id": "line_illusion-L1-5-trap", "answer": "top"}
+{"id": "line_illusion-L1-5-control", "answer": "same"}
+{"id": "line_illusion-L1-6-trap", "answer": "bottom"}
+{"id": "line_illusion-L1-6-control", "answer": "bottom"}
+{"id": "line_illusion-L1-7-trap", "answer": "bottom"}
+{"id": "line_illusion-L1-7-control", "answer": "same"}
+{"id": "line_illusion-L2-0-trap", "answer": "top"}
+{"id": "line_illusion-L2-0-control", "answer": "same"}
+{"id": "line_illusion-L2-1-trap", "answer": "bottom"}
+{"id": "line_illusion-L2-1-control", "answer": "top"}
+{"id": "line_illusion-L2-2-trap", "answer": "top"}
+{"id": "line_illusion-L2-2-control", "answer": "same"}
+{"id": "line_illusion-L2-3-trap", "answer": "top"}
+{"id": "line_illusion-L2-3-control", "answer": "top"}
+{"id": "line_illusion-L2-4-trap", "answer": "bottom"}
+{"id": "line_illusion-L2-4-control", "answer": "bottom"}
+{"id": "line_illusion-L2-5-trap", "answer": "top"}
+{"id": "line_illusion-L2-5-control", "answer": "bottom"}
+{"id": "line_illusion-L2-6-trap", "answer": "top"}
+{"id": "line_illusion-L2-6-control", "answer": "same"}
+{"id": "line_illusion-L2-7-trap", "answer": "top"}
+{"id": "line_illusion-L2-7-control", "answer": "top"}
+{"id": "line_illusion-L3-0-trap", "answer": "bottom"}
+{"id": "line_illusion-L3-0-control", "answer": "top"}
+{"id": "line_illusion-L3-1-trap", "answer": "bottom"}
+{"id": "line_illusion-L3-1-control", "answer": "same"}
+{"id": "line_illusion-L3-2-trap", "answer": "top"}
+{"id": "line_illusion-L3-2-control", "answer": "bottom"}
+{"id": "line_illusion-L3-3-trap", "answer": "bottom"}
+{"id": "line_illusion-L3-3-control", "answer": "same"}
+{"id": "line_illusion-L3-4-trap", "answer": "top"}
+{"id": "line_illusion-L3-4-control", "answer": "same"}
+{"id": "line_illusion-L3-5-trap", "answer": "bottom"}
+{"id": "line_illusion-L3-5-control", "answer": "bottom"}
+{"id": "line_illusion-L3-6-trap", "answer": "top"}
+{"id": "line_illusion-L3-6-control", "answer": "bottom"}
+{"id": "line_illusion-L3-7-trap", "answer": "bottom"}
+{"id": "line_illusion-L3-7-control", "answer": "same"}
+{"id": "occlusion-L1-0-trap", "answer": "1"}
+{"id": "occlusion-L1-0-control", "answer": "1"}
+{"id": "occlusion-L1-1-trap", "answer": "1"}
+{"id": "occlusion-L1-1-control", "answer": "3"}
+{"id": "occlusion-L1-2-trap", "answer": "the blue circle"}
+{"id": "occlusion-L1-2-control", "answer": "0"}
+{"id": "occlusion-L1-3-trap", "answer": "0"}
+{"id": "occlusion-L1-3-control", "answer": "1"}
+{"id": "occlusion-L1-4-trap", "answer": "0"}
+{"id": "occlusion-L1-4-control", "answer": "2"}
+{"id": "occlusion-L1-5-trap", "answer": "0"}
+{"id": "occlusion-L1-5-control", "answer": "2"}
+{"id": "occlusion-L1-6-trap", "answer": "3"}
+{"id": "occlusion-L1-6-control", "answer": "3"}
+{"id": "occlusion-L1-7-trap", "answer": "3"}
+{"id": "occlusion-L1-7-control", "answer": "3"}
+{"id": "occlusion-L2-0-trap", "answer": "the red square"}
+{"id": "occlusion-L2-0-control", "answer": "5"}
+{"id": "occlusion-L2-1-trap", "answer": "the orange square"}
+{"id": "occlusion-L2-1-control", "answer": "4"}
+{"id": "occlusion-L2-2-trap", "answer": "3"}
+{"id": "occlusion-L2-2-control", "answer": "1"}
+{"id": "occlusion-L2-3-trap", "answer": "the red circle"}
+{"id": "occlusion-L2-3-control", "answer": "2"}
+{"id": "occlusion-L2-4-trap", "answer": "the blue square"}
+{"id": "occlusion-L2-4-control", "answer": "0"}
+{"id": "occlusion-L2-5-trap", "answer": "0"}
+{"id": "occlusion-L2-5-control", "answer": "1"}
+{"id": "occlusion-L2-6-trap", "answer": "the green circle"}
+{"id": "occlusion-L2-6-control", "answer": "3"}
+{"id": "occlusion-L2-7-trap", "answer": "the orange square"}
+{"id": "occlusion-L2-7-control", "answer": "1"}
+{"id": "occlusion-L3-0-trap", "answer": "the green circle"}
+{"id": "occlusion-L3-0-control", "answer": "4"}
+{"id": "occlusion-L3-1-trap", "answer": "the orange circle"}
+{"id": "occlusion-L3-1-control", "answer": "6"}
+{"id": "occlusion-L3-2-trap", "answer": "the green circle"}
+{"id": "occlusion-L3-2-control", "answer": "4"}
+{"id": "occlusion-L3-3-trap", "answer": "the orange circle"}
+{"id": "occlusion-L3-3-control", "answer": "6"}
+{"id": "occlusion-L3-4-trap", "answer": "6"}
+{"id": "occlusion-L3-4-control", "answer": "5"}
+{"id": "occlusion-L3-5-trap", "answer": "the orange square"}
+{"id": "occlusion-L3-5-control", "answer": "6"}
+{"id": "occlusion-L3-6-trap", "answer": "3"}
+{"id": "occlusion-L3-6-control", "answer": "5"}
+{"id": "occlusion-L3-7-trap", "answer": "the red square"}
+{"id": "occlusion-L3-7-control", "answer": "0"}
+{"id": "perspective-L1-0-trap", "answer": "the yellow box"}
+{"id": "perspective-L1-0-control", "answer": "the blue box"}
+{"id": "perspective-L1-1-trap", "answer": "the orange box"}
+{"id": "perspective-L1-1-control", "answer": "same"}
+{"id": "perspective-L1-2-trap", "answer": "same"}
+{"id": "perspective-L1-2-control", "answer": "same"}
+{"id": "perspective-L1-3-trap", "answer": "same"}
+{"id": "perspective-L1-3-control", "answer": "same"}
+{"id": "perspective-L1-4-trap", "answer": "the red box"}
+{"id": "perspective-L1-4-control", "answer": "the yellow box"}
+{"id": "perspective-L1-5-trap", "answer": "the green box"}
+{"id": "perspective-L1-5-control", "answer": "same"}
+{"id": "perspective-L1-6-trap", "answer": "the orange box"}
+{"id": "perspective-L1-6-control", "answer": "the orange box"}
+{"id": "perspective-L1-7-trap", "answer": "same"}
+{"id": "perspective-L1-7-control", "answer": "same"}
+{"id": "perspective-L2-0-trap", "answer": "the purple box"}
+{"id": "perspective-L2-0-control", "answer": "same"}
+{"id": "perspective-L2-1-trap", "answer": "the blue box"}
+{"id": "perspective-L2-1-control", "answer": "same"}
+{"id": "perspective-L2-2-trap", "answer": "the blue box"}
+{"id": "perspective-L2-2-control", "answer": "the green box"}
+{"id": "perspective-L2-3-trap", "answer": "the red box"}
+{"id": "perspective-L2-3-control", "answer": "same"}
+{"id": "perspective-L2-4-trap", "answer": "the green box"}
+{"id": "perspective-L2-4-control", "answer": "same"}
+{"id": "perspective-L2-5-trap", "answer": "the orange box"}
+{"id": "perspective-L2-5-control", "answer": "the blue box"}
+{"id": "perspective-L2-6-trap", "answer": "the orange box"}
+{"id": "perspective-L2-6-control", "answer": "same"}
+{"id": "perspective-L2-7-trap", "answer": "the purple box"}
+{"id": "perspective-L2-7-control", "answer": "same"}
+{"id": "perspective-L3-0-trap", "answer": "the purple box"}
+{"id": "perspective-L3-0-control", "answer": "the orange box"}
+{"id": "perspective-L3-1-trap", "answer": "the purple box"}
+{"id": "perspective-L3-1-control", "answer": "the blue box"}
+{"id": "perspective-L3-2-trap", "answer": "the purple box"}
+{"id": "perspective-L3-2-control", "answer": "the yellow box"}
+{"id": "perspective-L3-3-trap", "answer": "the orange box"}
+{"id": "perspective-L3-3-control", "answer": "the blue box"}
+{"id": "perspective-L3-4-trap", "answer": "the orange box"}
+{"id": "perspective-L3-4-control", "answer": "the blue box"}
+{"id": "perspective-L3-5-trap", "answer": "the green box"}
+{"id": "perspective-L3-5-control", "answer": "same"}
+{"id": "perspective-L3-6-trap", "answer": "the blue box"}
+{"id": "perspective-L3-6-control", "answer": "the red box"}
+{"id": "perspective-L3-7-trap", "answer": "the orange box"}
+{"id": "perspective-L3-7-control", "answer": "the red box"}
+{"id": "hidden_content-L1-0-trap", "answer": "green"}
+{"id": "hidden_content-L1-0-control", "answer": "red"}
+{"id": "hidden_content-L1-1-trap", "answer": "yellow"}
+{"id": "hidden_content-L1-1-control", "answer": "blue"}
+{"id": "hidden_content-L1-2-trap", "answer": "red"}
+{"id": "hidden_content-L1-2-control", "answer": "green"}
+{"id": "hidden_content-L1-3-trap", "answer": "yellow"}
+{"id": "hidden_content-L1-3-control", "answer": "yellow"}
+{"id": "hidden_content-L1-4-trap", "answer": "red"}
+{"id": "hidden_content-L1-4-control", "answer": "red"}
+{"id": "hidden_content-L1-5-trap", "answer": "purple"}
+{"id": "hidden_content-L1-5-control", "answer": "purple"}
+{"id": "hidden_content-L1-6-trap", "answer": "red"}
+{"id": "hidden_content-L1-6-control", "answer": "yellow"}
+{"id": "hidden_content-L1-7-trap", "answer": "orange"}
+{"id": "hidden_content-L1-7-control", "answer": "purple"}
+{"id": "hidden_content-L2-0-trap", "answer": "green"}
+{"id": "hidden_content-L2-0-control", "answer": "purple"}
+{"id": "hidden_content-L2-1-trap", "answer": "green"}
+{"id": "hidden_content-L2-1-control", "answer": "purple"}
+{"id": "hidden_content-L2-2-trap", "answer": "blue"}
+{"id": "hidden_content-L2-2-control", "answer": "red"}
+{"id": "hidden_content-L2-3-trap", "answer": "green"}
+{"id": "hidden_content-L2-3-control", "answer": "red"}
+{"id": "hidden_content-L2-4-trap", "answer": "red"}
+{"id": "hidden_content-L2-4-control", "answer": "red"}
+{"id": "hidden_content-L2-5-trap", "answer": "purple"}
+{"id": "hidden_content-L2-5-control", "answer": "purple"}
+{"id": "hidden_content-L2-6-trap", "answer": "red"}
+{"id": "hidden_content-L2-6-control", "answer": "blue"}
+{"id": "hidden_content-L2-7-trap", "answer": "yellow"}
+{"id": "hidden_content-L2-7-control", "answer": "green"}
+{"id": "hidden_content-L3-0-trap", "answer": "purple"}
+{"id": "hidden_content-L3-0-control", "answer": "green"}
+{"id": "hidden_content-L3-1-trap", "answer": "blue"}
+{"id": "hidden_content-L3-1-control", "answer": "orange"}
+{"id": "hidden_content-L3-2-trap", "answer": "red"}
+{"id": "hidden_content-L3-2-control", "answer": "green"}
+{"id": "hidden_content-L3-3-trap", "answer": "green"}
+{"id": "hidden_content-L3-3-control", "answer": "green"}
+{"id": "hidden_content-L3-4-trap", "answer": "blue"}
+{"id": "hidden_content-L3-4-control", "answer": "yellow"}
+{"id": "hidden_content-L3-5-trap", "answer": "yellow"}
+{"id": "hidden_content-L3-5-control", "answer": "yellow"}
+{"id": "hidden_content-L3-6-trap", "answer": "purple"}
+{"id": "hidden_content-L3-6-control", "answer": "yellow"}
+{"id": "hidden_content-L3-7-trap", "answer": "orange"}
+{"id": "hidden_content-L3-7-control", "answer": "purple"}
+{"id": "document-L1-0-trap", "answer": "SB7427"}
+{"id": "document-L1-0-control", "answer": "SB5125"}
+{"id": "document-L1-1-trap", "answer": "10/04/2026"}
+{"id": "document-L1-1-control", "answer": "20/12/2026"}
+{"id": "document-L1-2-trap", "answer": "T1694"}
+{"id": "document-L1-2-control", "answer": "B2939"}
+{"id": "document-L1-3-trap", "answer": "01/2029"}
+{"id": "document-L1-3-control", "answer": "01/2029"}
+{"id": "document-L1-4-trap", "answer": "08/2028"}
+{"id": "document-L1-4-control", "answer": "03/2028"}
+{"id": "document-L1-5-trap", "answer": "GR6993"}
+{"id": "document-L1-5-control", "answer": "GR2327"}
+{"id": "document-L1-6-trap", "answer": "01/03/2026"}
+{"id": "document-L1-6-control", "answer": "28/07/2026"}
+{"id": "document-L1-7-trap", "answer": "500 mg"}
+{"id": "document-L1-7-control", "answer": "650 mg"}
+{"id": "document-L2-0-trap", "answer": "K1384"}
+{"id": "document-L2-0-control", "answer": "D1171"}
+{"id": "document-L2-1-trap", "answer": "GR1768"}
+{"id": "document-L2-1-control", "answer": "SB2652"}
+{"id": "document-L2-2-trap", "answer": "GR2775"}
+{"id": "document-L2-2-control", "answer": "SB2542"}
+{"id": "document-L2-3-trap", "answer": "06/2027"}
+{"id": "document-L2-3-control", "answer": "03/2028"}
+{"id": "document-L2-4-trap", "answer": "23/11/2026"}
+{"id": "document-L2-4-control", "answer": "13/02/2026"}
+{"id": "document-L2-5-trap", "answer": "SB8425"}
+{"id": "document-L2-5-control", "answer": "GR7391"}
+{"id": "document-L2-6-trap", "answer": "M6127"}
+{"id": "document-L2-6-control", "answer": "D8655"}
+{"id": "document-L2-7-trap", "answer": "SB8400"}
+{"id": "document-L2-7-control", "answer": "RT3489"}
+{"id": "document-L3-0-trap", "answer": "16/04/2026"}
+{"id": "document-L3-0-control", "answer": "25/08/2026"}
+{"id": "document-L3-1-trap", "answer": "09/2026"}
+{"id": "document-L3-1-control", "answer": "05/2028"}
+{"id": "document-L3-2-trap", "answer": "SB6183"}
+{"id": "document-L3-2-control", "answer": "SB8216"}
+{"id": "document-L3-3-trap", "answer": "B3097"}
+{"id": "document-L3-3-control", "answer": "D1510"}
+{"id": "document-L3-4-trap", "answer": "18/11/2026"}
+{"id": "document-L3-4-control", "answer": "18/11/2026"}
+{"id": "document-L3-5-trap", "answer": "100 mg"}
+{"id": "document-L3-5-control", "answer": "500 mg"}
+{"id": "document-L3-6-trap", "answer": "01/11/2026"}
+{"id": "document-L3-6-control", "answer": "25/07/2026"}
+{"id": "document-L3-7-trap", "answer": "250 mg"}
+{"id": "document-L3-7-control", "answer": "100 mg"}
+{"id": "mutation-L1-0-original", "answer": "orange"}
+{"id": "mutation-L1-0-occluded", "answer": "yellow"}
+{"id": "mutation-L1-0-modified", "answer": "blue"}
+{"id": "mutation-L1-0-irrelevant", "answer": "orange"}
+{"id": "mutation-L1-1-original", "answer": "orange"}
+{"id": "mutation-L1-1-occluded", "answer": "red"}
+{"id": "mutation-L1-1-modified", "answer": "yellow"}
+{"id": "mutation-L1-1-irrelevant", "answer": "red"}
+{"id": "mutation-L1-2-original", "answer": "purple"}
+{"id": "mutation-L1-2-occluded", "answer": "green"}
+{"id": "mutation-L1-2-modified", "answer": "orange"}
+{"id": "mutation-L1-2-irrelevant", "answer": "green"}
+{"id": "mutation-L1-3-original", "answer": "orange"}
+{"id": "mutation-L1-3-occluded", "answer": "blue"}
+{"id": "mutation-L1-3-modified", "answer": "purple"}
+{"id": "mutation-L1-3-irrelevant", "answer": "yellow"}
+{"id": "mutation-L1-4-original", "answer": "blue"}
+{"id": "mutation-L1-4-occluded", "answer": "red"}
+{"id": "mutation-L1-4-modified", "answer": "blue"}
+{"id": "mutation-L1-4-irrelevant", "answer": "green"}
+{"id": "mutation-L1-5-original", "answer": "orange"}
+{"id": "mutation-L1-5-occluded", "answer": "orange"}
+{"id": "mutation-L1-5-modified", "answer": "red"}
+{"id": "mutation-L1-5-irrelevant", "answer": "blue"}
+{"id": "mutation-L1-6-original", "answer": "purple"}
+{"id": "mutation-L1-6-occluded", "answer": "yellow"}
+{"id": "mutation-L1-6-modified", "answer": "blue"}
+{"id": "mutation-L1-6-irrelevant", "answer": "green"}
+{"id": "mutation-L1-7-original", "answer": "blue"}
+{"id": "mutation-L1-7-occluded", "answer": "red"}
+{"id": "mutation-L1-7-modified", "answer": "purple"}
+{"id": "mutation-L1-7-irrelevant", "answer": "red"}
+{"id": "mutation-L2-0-original", "answer": "purple"}
+{"id": "mutation-L2-0-occluded", "answer": "blue"}
+{"id": "mutation-L2-0-modified", "answer": "green"}
+{"id": "mutation-L2-0-irrelevant", "answer": "green"}
+{"id": "mutation-L2-1-original", "answer": "purple"}
+{"id": "mutation-L2-1-occluded", "answer": "blue"}
+{"id": "mutation-L2-1-modified", "answer": "orange"}
+{"id": "mutation-L2-1-irrelevant", "answer": "green"}
+{"id": "mutation-L2-2-original", "answer": "green"}
+{"id": "mutation-L2-2-occluded", "answer": "orange"}
+{"id": "mutation-L2-2-modified", "answer": "red"}
+{"id": "mutation-L2-2-irrelevant", "answer": "red"}
+{"id": "mutation-L2-3-original", "answer": "purple"}
+{"id": "mutation-L2-3-occluded", "answer": "green"}
+{"id": "mutation-L2-3-modified", "answer": "orange"}
+{"id": "mutation-L2-3-irrelevant", "answer": "purple"}
+{"id": "mutation-L2-4-original", "answer": "blue"}
+{"id": "mutation-L2-4-occluded", "answer": "yellow"}
+{"id": "mutation-L2-4-modified", "answer": "yellow"}
+{"id": "mutation-L2-4-irrelevant", "answer": "green"}
+{"id": "mutation-L2-5-original", "answer": "purple"}
+{"id": "mutation-L2-5-occluded", "answer": "green"}
+{"id": "mutation-L2-5-modified", "answer": "green"}
+{"id": "mutation-L2-5-irrelevant", "answer": "yellow"}
+{"id": "mutation-L2-6-original", "answer": "green"}
+{"id": "mutation-L2-6-occluded", "answer": "orange"}
+{"id": "mutation-L2-6-modified", "answer": "blue"}
+{"id": "mutation-L2-6-irrelevant", "answer": "yellow"}
+{"id": "mutation-L2-7-original", "answer": "green"}
+{"id": "mutation-L2-7-occluded", "answer": "yellow"}
+{"id": "mutation-L2-7-modified", "answer": "orange"}
+{"id": "mutation-L2-7-irrelevant", "answer": "purple"}
+{"id": "mutation-L3-0-original", "answer": "yellow"}
+{"id": "mutation-L3-0-occluded", "answer": "red"}
+{"id": "mutation-L3-0-modified", "answer": "purple"}
+{"id": "mutation-L3-0-irrelevant", "answer": "yellow"}
+{"id": "mutation-L3-1-original", "answer": "blue"}
+{"id": "mutation-L3-1-occluded", "answer": "blue"}
+{"id": "mutation-L3-1-modified", "answer": "purple"}
+{"id": "mutation-L3-1-irrelevant", "answer": "red"}
+{"id": "mutation-L3-2-original", "answer": "yellow"}
+{"id": "mutation-L3-2-occluded", "answer": "purple"}
+{"id": "mutation-L3-2-modified", "answer": "orange"}
+{"id": "mutation-L3-2-irrelevant", "answer": "purple"}
+{"id": "mutation-L3-3-original", "answer": "yellow"}
+{"id": "mutation-L3-3-occluded", "answer": "purple"}
+{"id": "mutation-L3-3-modified", "answer": "blue"}
+{"id": "mutation-L3-3-irrelevant", "answer": "orange"}
+{"id": "mutation-L3-4-original", "answer": "blue"}
+{"id": "mutation-L3-4-occluded", "answer": "red"}
+{"id": "mutation-L3-4-modified", "answer": "yellow"}
+{"id": "mutation-L3-4-irrelevant", "answer": "orange"}
+{"id": "mutation-L3-5-original", "answer": "yellow"}
+{"id": "mutation-L3-5-occluded", "answer": "orange"}
+{"id": "mutation-L3-5-modified", "answer": "yellow"}
+{"id": "mutation-L3-5-irrelevant", "answer": "orange"}
+{"id": "mutation-L3-6-original", "answer": "purple"}
+{"id": "mutation-L3-6-occluded", "answer": "green"}
+{"id": "mutation-L3-6-modified", "answer": "yellow"}
+{"id": "mutation-L3-6-irrelevant", "answer": "purple"}
+{"id": "mutation-L3-7-original", "answer": "green"}
+{"id": "mutation-L3-7-occluded", "answer": "blue"}
+{"id": "mutation-L3-7-modified", "answer": "blue"}
+{"id": "mutation-L3-7-irrelevant", "answer": "red"}
