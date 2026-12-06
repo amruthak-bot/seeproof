@@ -71,7 +71,7 @@ python3 -m seeproof evaluate --model file:my_answers.jsonl</pre></div></section>
 
 <section><h2>Limits, stated plainly</h2><div class="card"><ul>
 <li>The scenes are synthetic and simple on purpose, so the truth is certain. Real photos are messier.</li>
-<li>Only one real model has been run, once. Scores from one run on a small synthetic set are indicative, not a ranking. The other rows are baselines: "first-glance" is a simulation, not real AI.</li>
+<li>Two real models were run, once each on this set, and one of them once more on a fresh set. Other models were not completed because the free tier ran out or timed out. Scores from single runs on a small synthetic set are indicative, not a ranking. The other rows are baselines: "first-glance" is a simulation, not real AI.</li>
 <li>The perspective questions tell the model the floor is flat and higher means farther. That is the rule used to decide the answer.</li>
 </ul></div></section>
 </div>
@@ -98,7 +98,7 @@ const show=()=>{const g=`${$("tfam").value}-L${$("tlvl").value}-${$("tk").value}
 $("twin").innerHTML=m.map(s=>`<div><img src="data/${s.image}"><small><b>${s.role}</b>: answer = ${s.answer}</small></div>`).join("");
 $("tcap").textContent="Same question for every picture: "+m[0].question};
 $("tfam").onchange=upd;$("tlvl").onchange=upd;$("tk").onchange=show;upd()}
-const files=["openai_gemini-3.5-flash-lite","oracle","glance","abstain"];
+const files=["openai_gemini-3.5-flash-lite","openai_gemini-3.1-flash-lite","oracle","glance","abstain"];
 Promise.all(files.map(f=>fetch(`data/results_${f}.json`).then(r=>r.json()))).then(R=>{
 const pc=x=>x==null?"n/a":Math.round(x*100)+"%";
 let h="<table><tr><th>Model</th><th>1. Accuracy</th><th>2. Right for the right reason</th><th>3. Unsupported assumptions (lower is better)</th><th>4. Robust to irrelevant change</th></tr>";
@@ -108,6 +108,6 @@ R.forEach(r=>{r.error_types.forEach(e=>{h+=`<tr><td>${r.model}</td><td>${e.famil
 h+="</table><h3>Cost of the trap (control accuracy minus trap accuracy)</h3><table><tr><th>Model</th>"+Object.keys(R[0].trap_cost).map(k=>`<th>${k}</th>`).join("")+"</tr>";
 R.forEach(r=>{h+=`<tr><td>${r.model}</td>`+Object.keys(R[0].trap_cost).map(k=>`<td>${pc(r.trap_cost[k])}</td>`).join("")+"</tr>"});
 $("results").innerHTML=h+"</table>";
-$("resnote").textContent="Gemini 3.5 Flash-Lite is a real model, run once through the free Gemini API on this dataset (one run, temperature 0, 336 questions). The other three rows are baselines: oracle only checks the scorer (must be 100%), first-glance is a simulation that always follows the trap, always-abstain hedges everything. Evidence grounding is a keyword heuristic."});
+$("resnote").textContent="Gemini 3.5 Flash-Lite and Gemini 3.1 Flash-Lite are real models, each run once through the free Gemini API on this dataset (one run each, temperature 0, 336 questions). On a second, fresh set of 252 scenes (different random seed, data_fresh/ in the repo) Gemini 3.5 Flash-Lite scored 83.3% (95% range 78.2 to 87.4), close to its 85.7% here. The other rows are baselines: oracle only checks the scorer (must be 100%), first-glance is a simulation that always follows the trap, always-abstain hedges everything. Evidence grounding is a keyword heuristic."});
 fetch("data/validation.json").then(r=>r.json()).then(v=>{$("valid").innerHTML=`<p><b>${v.samples-v.failed} of ${v.samples}</b> samples pass image-level checks: line lengths measured in pixels, shape visibility counted in pixels, hidden shapes confirmed fully covered, marked-shape colours read from the image, and every answer present in its options.</p><p class="mut">Answers are computed from scene data by construction; the image checks confirm that the pictures match the data.</p>`});
 </script></body></html>

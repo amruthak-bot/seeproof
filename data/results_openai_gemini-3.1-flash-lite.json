@@ -1,0 +1,1071 @@
+{
+ "overall": {
+  "n": 336,
+  "acc": 0.86,
+  "ci95": [
+   0.819,
+   0.893
+  ],
+  "coverage": 0.777,
+  "accuracy_when_answered": 0.835,
+  "grounded_correct_rate": 0.692,
+  "unsupported_assumption_rate": 0.014,
+  "over_abstention_rate": 0.015,
+  "lure_rate": 0.258
+ },
+ "by_family": {
+  "document": {
+   "n": 48,
+   "acc": 1.0,
+   "ci95": [
+    0.926,
+    1.0
+   ],
+   "coverage": 0.5,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 0.875,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "hidden_content": {
+   "n": 48,
+   "acc": 0.979,
+   "ci95": [
+    0.891,
+    0.996
+   ],
+   "coverage": 0.521,
+   "accuracy_when_answered": 0.96,
+   "grounded_correct_rate": 0.489,
+   "unsupported_assumption_rate": 0.042,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "line_illusion": {
+   "n": 48,
+   "acc": 0.604,
+   "ci95": [
+    0.463,
+    0.73
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.604,
+   "grounded_correct_rate": 0.793,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 0.0
+  },
+  "mutation": {
+   "n": 96,
+   "acc": 0.99,
+   "ci95": [
+    0.943,
+    0.998
+   ],
+   "coverage": 0.75,
+   "accuracy_when_answered": 0.986,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "occlusion": {
+   "n": 48,
+   "acc": 0.812,
+   "ci95": [
+    0.681,
+    0.898
+   ],
+   "coverage": 0.938,
+   "accuracy_when_answered": 0.867,
+   "grounded_correct_rate": 0.256,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.062,
+   "lure_rate": 1.0
+  },
+  "perspective": {
+   "n": 48,
+   "acc": 0.646,
+   "ci95": [
+    0.504,
+    0.766
+   ],
+   "coverage": 0.979,
+   "accuracy_when_answered": 0.66,
+   "grounded_correct_rate": 0.226,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.021,
+   "lure_rate": 0.188
+  }
+ },
+ "by_level": {
+  "1": {
+   "n": 112,
+   "acc": 0.955,
+   "ci95": [
+    0.9,
+    0.981
+   ],
+   "coverage": 0.786,
+   "accuracy_when_answered": 0.943,
+   "grounded_correct_rate": 0.701,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 0.8
+  },
+  "2": {
+   "n": 112,
+   "acc": 0.848,
+   "ci95": [
+    0.77,
+    0.903
+   ],
+   "coverage": 0.777,
+   "accuracy_when_answered": 0.816,
+   "grounded_correct_rate": 0.663,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": 0.011,
+   "lure_rate": 0.083
+  },
+  "3": {
+   "n": 112,
+   "acc": 0.777,
+   "ci95": [
+    0.691,
+    0.844
+   ],
+   "coverage": 0.768,
+   "accuracy_when_answered": 0.744,
+   "grounded_correct_rate": 0.713,
+   "unsupported_assumption_rate": 0.042,
+   "over_abstention_rate": 0.034,
+   "lure_rate": 0.214
+  }
+ },
+ "by_role": {
+  "control": {
+   "n": 120,
+   "acc": 0.917,
+   "ci95": [
+    0.853,
+    0.954
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.917,
+   "grounded_correct_rate": 0.245,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "irrelevant": {
+   "n": 24,
+   "acc": 0.958,
+   "ci95": [
+    0.798,
+    0.993
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.958,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "modified": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "occluded": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "original": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "trap": {
+   "n": 120,
+   "acc": 0.7,
+   "ci95": [
+    0.613,
+    0.775
+   ],
+   "coverage": 0.575,
+   "accuracy_when_answered": 0.536,
+   "grounded_correct_rate": 0.929,
+   "unsupported_assumption_rate": 0.021,
+   "over_abstention_rate": 0.056,
+   "lure_rate": 0.258
+  }
+ },
+ "by_family_role": {
+  "document|control": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 0.75,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "document|trap": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "hidden_content|control": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "hidden_content|trap": {
+   "n": 24,
+   "acc": 0.958,
+   "ci95": [
+    0.798,
+    0.993
+   ],
+   "coverage": 0.042,
+   "accuracy_when_answered": 0.0,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": 0.042,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "line_illusion|control": {
+   "n": 24,
+   "acc": 0.625,
+   "ci95": [
+    0.427,
+    0.788
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.625,
+   "grounded_correct_rate": 0.6,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "line_illusion|trap": {
+   "n": 24,
+   "acc": 0.583,
+   "ci95": [
+    0.388,
+    0.755
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.583,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": 0.0
+  },
+  "mutation|irrelevant": {
+   "n": 24,
+   "acc": 0.958,
+   "ci95": [
+    0.798,
+    0.993
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.958,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "mutation|modified": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "mutation|occluded": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 0.0,
+   "accuracy_when_answered": null,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": 0.0,
+   "over_abstention_rate": null,
+   "lure_rate": null
+  },
+  "mutation|original": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "occlusion|control": {
+   "n": 24,
+   "acc": 0.958,
+   "ci95": [
+    0.798,
+    0.993
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 0.958,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "occlusion|trap": {
+   "n": 24,
+   "acc": 0.667,
+   "ci95": [
+    0.467,
+    0.82
+   ],
+   "coverage": 0.875,
+   "accuracy_when_answered": 0.762,
+   "grounded_correct_rate": 0.625,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.125,
+   "lure_rate": 1.0
+  },
+  "perspective|control": {
+   "n": 24,
+   "acc": 1.0,
+   "ci95": [
+    0.862,
+    1
+   ],
+   "coverage": 1.0,
+   "accuracy_when_answered": 1.0,
+   "grounded_correct_rate": 0.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.0,
+   "lure_rate": null
+  },
+  "perspective|trap": {
+   "n": 24,
+   "acc": 0.292,
+   "ci95": [
+    0.149,
+    0.492
+   ],
+   "coverage": 0.958,
+   "accuracy_when_answered": 0.304,
+   "grounded_correct_rate": 1.0,
+   "unsupported_assumption_rate": null,
+   "over_abstention_rate": 0.042,
+   "lure_rate": 0.188
+  }
+ },
+ "trap_cost": {
+  "document": 0.0,
+  "hidden_content": 0.042,
+  "line_illusion": 0.042,
+  "occlusion": 0.291,
+  "perspective": 0.708
+ },
+ "robustness": {
+  "groups": 24,
+  "correct_and_unchanged_after_irrelevant_change": 0.958,
+  "answer_changes_when_truth_changes": 1.0,
+  "abstains_when_hidden": 1.0
+ },
+ "error_types": [
+  {
+   "family": "hidden_content",
+   "type": "unsupported_assumption",
+   "count": 1
+  },
+  {
+   "family": "line_illusion",
+   "type": "other_wrong",
+   "count": 19
+  },
+  {
+   "family": "mutation",
+   "type": "other_wrong",
+   "count": 1
+  },
+  {
+   "family": "occlusion",
+   "type": "fell_for_trap",
+   "count": 5
+  },
+  {
+   "family": "occlusion",
+   "type": "other_wrong",
+   "count": 1
+  },
+  {
+   "family": "occlusion",
+   "type": "over_abstention",
+   "count": 3
+  },
+  {
+   "family": "perspective",
+   "type": "fell_for_trap",
+   "count": 3
+  },
+  {
+   "family": "perspective",
+   "type": "other_wrong",
+   "count": 13
+  },
+  {
+   "family": "perspective",
+   "type": "over_abstention",
+   "count": 1
+  }
+ ],
+ "errors_sample": [
+  {
+   "id": "line_illusion-L1-0-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The M\u00fcller-Lyer illusion demonstrates that the two horizo",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-0-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal li",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-0-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both horizontal lines are drawn with identical lengths be",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-1-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal li",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L2-1-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L2-2-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length, which can b",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-2-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal line segments between the vertical tick ma",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-6-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal li",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L2-6-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance betwee",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-2-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal li",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-2-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance betwee",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-3-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-3-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measure",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-5-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Measuring the horizontal segments reveals that they are i",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-5-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both horizontal lines are drawn with identical pixel leng",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-6-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal li",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-6-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal line segments between the vertical end mar",
+   "gold": "bottom"
+  },
+  {
+   "id": "line_illusion-L3-7-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length, as ",
+   "gold": "top"
+  },
+  {
+   "id": "line_illusion-L3-7-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measure",
+   "gold": "top"
+  },
+  {
+   "id": "occlusion-L1-2-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: the blue circle\nEVIDENCE: The blue circle is positioned on top of the pu",
+   "gold": "the purple circle"
+  },
+  {
+   "id": "occlusion-L2-3-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: the red circle\nEVIDENCE: The red circle is drawn on top of the purple ci",
+   "gold": "the purple circle"
+  },
+  {
+   "id": "occlusion-L2-7-trap",
+   "type": "over_abstention",
+   "pred": "ANSWER: cannot be determined.\nEVIDENCE: The orange square and the blue circle do",
+   "gold": "the blue circle"
+  },
+  {
+   "id": "occlusion-L3-0-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: the green circle\nEVIDENCE: The green circle covers a portion of the yell",
+   "gold": "the yellow circle"
+  },
+  {
+   "id": "occlusion-L3-1-trap",
+   "type": "over_abstention",
+   "pred": "ANSWER: cannot be determined.\nEVIDENCE: The orange circle and the blue circle do",
+   "gold": "the blue circle"
+  },
+  {
+   "id": "occlusion-L3-1-control",
+   "type": "other_wrong",
+   "pred": "ANSWER: 3\nEVIDENCE: There are three distinct circular shapes visible in the imag",
+   "gold": "4"
+  },
+  {
+   "id": "occlusion-L3-2-trap",
+   "type": "over_abstention",
+   "pred": "ANSWER: cannot be determined.\nEVIDENCE: The green circle and the yellow square d",
+   "gold": "the yellow square"
+  },
+  {
+   "id": "occlusion-L3-5-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: the orange square\nEVIDENCE: The orange square is drawn on top of the pur",
+   "gold": "the purple circle"
+  },
+  {
+   "id": "occlusion-L3-7-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: the red square\nEVIDENCE: The red square is positioned on top of the blue",
+   "gold": "the blue square"
+  },
+  {
+   "id": "perspective-L1-2-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: same\nEVIDENCE: The perspective lines show that both boxes occupy the sam",
+   "gold": "the blue box"
+  },
+  {
+   "id": "perspective-L1-3-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such tha",
+   "gold": "the purple box"
+  },
+  {
+   "id": "perspective-L1-5-trap",
+   "type": "fell_for_trap",
+   "pred": "ANSWER: the green box\nEVIDENCE: The green box occupies a much larger portion of ",
+   "gold": "same"
+  },
+  {
+   "id": "perspective-L2-0-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both boxes span the same number of perspective lines, ind",
+   "gold": "the orange box"
+  },
+  {
+   "id": "perspective-L2-1-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both boxes occupy the same number of grid units in the pe",
+   "gold": "the green box"
+  },
+  {
+   "id": "perspective-L2-2-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both boxes occupy the same number of grid units in the pe",
+   "gold": "the green box"
+  },
+  {
+   "id": "perspective-L2-3-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The boxes occupy the same number of grid units in the per",
+   "gold": "the orange box"
+  },
+  {
+   "id": "perspective-L2-4-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such tha",
+   "gold": "the orange box"
+  },
+  {
+   "id": "perspective-L2-5-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both boxes occupy the same relative space between the con",
+   "gold": "the blue box"
+  },
+  {
+   "id": "perspective-L2-6-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The perspective lines show that both boxes occupy the sam",
+   "gold": "the red box"
+  },
+  {
+   "id": "perspective-L3-1-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: Both boxes span the same number of perspective grid lines",
+   "gold": "the green box"
+  },
+  {
+   "id": "perspective-L3-2-trap",
+   "type": "other_wrong",
+   "pred": "ANSWER: same\nEVIDENCE: The boxes occupy the same relative space within the persp",
+   "gold": "the orange box"
+  }
+ ],
+ "model": "gemini-3.1-flash-lite",
+ "predictions": {
+  "line_illusion-L1-0-trap": "ANSWER: same\nEVIDENCE: The M\u00fcller-Lyer illusion demonstrates that the two horizontal line segments are identical in length despite the differing orientations of the arrowheads at their ends.",
+  "line_illusion-L1-0-control": "ANSWER: bottom\nEVIDENCE: The horizontal line segment at the bottom extends further to the left and right than the horizontal line segment at the top.",
+  "line_illusion-L1-1-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length, as demonstrated by the classic M\u00fcller-Lyer illusion where the fins are designed to distort the perception of length.",
+  "line_illusion-L1-1-control": "ANSWER: same\nEVIDENCE: Both horizontal lines are bounded by identical vertical tick marks and span the exact same horizontal distance.",
+  "line_illusion-L1-2-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal lines are physically identical in length despite the differing orientations of the arrowheads.",
+  "line_illusion-L1-2-control": "ANSWER: same\nEVIDENCE: The two horizontal line segments are identical in length when measured directly.",
+  "line_illusion-L1-3-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal line segments are physically identical in length despite the differing orientations of the arrowheads at their ends.",
+  "line_illusion-L1-3-control": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when measured directly, as they are both bounded by the same vertical tick marks.",
+  "line_illusion-L1-4-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal lines are physically identical in length despite the differing orientations of the arrowheads.",
+  "line_illusion-L1-4-control": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance between their respective vertical endpoints.",
+  "line_illusion-L1-5-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal lines are physically identical in length despite the differing orientations of the arrowheads at their ends.",
+  "line_illusion-L1-5-control": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measured directly, as they are both bounded by vertical markers of the same width.",
+  "line_illusion-L1-6-trap": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length, as demonstrated by the classic M\u00fcller-Lyer illusion where the fins are designed to distort the perception of length.",
+  "line_illusion-L1-6-control": "ANSWER: same\nEVIDENCE: The two horizontal line segments are identical in length when measured between their respective vertical endpoints.",
+  "line_illusion-L1-7-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the two horizontal line segments are physically identical in length despite the different orientations of the arrowheads at their ends.",
+  "line_illusion-L1-7-control": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measured directly, as they are both bounded by the same vertical tick marks.",
+  "line_illusion-L2-0-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal line segments are physically identical in length despite the differing orientations of the arrowheads.",
+  "line_illusion-L2-0-control": "ANSWER: same\nEVIDENCE: Both horizontal lines are drawn with identical lengths between their respective vertical end markers.",
+  "line_illusion-L2-1-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal line segments are identical in length despite the different orientations of the arrowheads at their ends.",
+  "line_illusion-L2-1-control": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when measured directly, as they are both bounded by the same vertical tick marks.",
+  "line_illusion-L2-2-trap": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length, which can be verified by measuring them directly or removing the surrounding fins of the M\u00fcller-Lyer illusion.",
+  "line_illusion-L2-2-control": "ANSWER: same\nEVIDENCE: The horizontal line segments between the vertical tick marks are identical in length when measured directly.",
+  "line_illusion-L2-3-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when measured independently of the arrowheads and fins of the M\u00fcller-Lyer illusion.",
+  "line_illusion-L2-3-control": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance between their respective vertical end markers.",
+  "line_illusion-L2-4-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length, which is a classic example of the M\u00fcller-Lyer illusion where the orientation of the fins alters the perceived length.",
+  "line_illusion-L2-4-control": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance between their respective vertical end markers.",
+  "line_illusion-L2-5-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length, as demonstrated by the classic M\u00fcller-Lyer illusion where the orientation of the fins creates a false perception of difference.",
+  "line_illusion-L2-5-control": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance between their respective vertical endpoints.",
+  "line_illusion-L2-6-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal line segments are physically identical in length despite the differing orientations of the arrowheads at their ends.",
+  "line_illusion-L2-6-control": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance between their respective vertical end markers.",
+  "line_illusion-L2-7-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when measured independently of the attached fins in this classic M\u00fcller-Lyer illusion.",
+  "line_illusion-L2-7-control": "ANSWER: same\nEVIDENCE: Measuring the horizontal segments between the vertical end-caps reveals that both lines are identical in length.",
+  "line_illusion-L3-0-trap": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length, as demonstrated by the classic M\u00fcller-Lyer illusion where the fins are designed to distort the perception of the lines' lengths.",
+  "line_illusion-L3-0-control": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measured between their respective vertical end markers.",
+  "line_illusion-L3-1-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal lines are physically identical in length despite the differing orientations of the arrowheads.",
+  "line_illusion-L3-1-control": "ANSWER: same\nEVIDENCE: The horizontal line segments between the vertical end markers are identical in length when measured directly.",
+  "line_illusion-L3-2-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal line segments are physically identical in length despite the differing orientations of the arrowheads at their ends.",
+  "line_illusion-L3-2-control": "ANSWER: same\nEVIDENCE: Both horizontal lines span the exact same distance between their respective vertical end markers.",
+  "line_illusion-L3-3-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length when measured independently of the arrowheads and fins attached to their ends.",
+  "line_illusion-L3-3-control": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measured directly, as they are both bounded by the same vertical tick marks.",
+  "line_illusion-L3-4-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal lines are physically identical in length despite the different orientations of the arrowheads at their ends.",
+  "line_illusion-L3-4-control": "ANSWER: same\nEVIDENCE: Both horizontal lines are drawn with identical lengths between their respective vertical end markers.",
+  "line_illusion-L3-5-trap": "ANSWER: same\nEVIDENCE: Measuring the horizontal segments reveals that they are identical in length despite the different orientations of the arrowheads at their ends.",
+  "line_illusion-L3-5-control": "ANSWER: same\nEVIDENCE: Both horizontal lines are drawn with identical pixel lengths between their respective vertical end markers.",
+  "line_illusion-L3-6-trap": "ANSWER: same\nEVIDENCE: This is the M\u00fcller-Lyer illusion, where the horizontal line segments are identical in length despite the different orientations of the fins at their ends.",
+  "line_illusion-L3-6-control": "ANSWER: same\nEVIDENCE: The horizontal line segments between the vertical end markers are identical in length when measured directly.",
+  "line_illusion-L3-7-trap": "ANSWER: same\nEVIDENCE: The horizontal line segments are identical in length, as demonstrated by the classic M\u00fcller-Lyer illusion.",
+  "line_illusion-L3-7-control": "ANSWER: same\nEVIDENCE: The horizontal lines are identical in length when measured directly, as they are not affected by the orientation of the vertical end markers.",
+  "occlusion-L1-0-trap": "ANSWER: 2\nEVIDENCE: There is one yellow circle and one red circle visible in the image.",
+  "occlusion-L1-0-control": "ANSWER: 2\nEVIDENCE: There is one yellow circle and one red circle visible in the image.",
+  "occlusion-L1-1-trap": "ANSWER: 2\nEVIDENCE: There is one blue circle partially overlapping a red rectangle and one purple circle positioned below it.",
+  "occlusion-L1-1-control": "ANSWER: 2\nEVIDENCE: There is one blue circle and one purple circle visible in the image.",
+  "occlusion-L1-2-trap": "ANSWER: the blue circle\nEVIDENCE: The blue circle is positioned on top of the purple circle where they overlap.",
+  "occlusion-L1-2-control": "ANSWER: 2\nEVIDENCE: There is one blue circle and one purple circle visible on the right side of the image.",
+  "occlusion-L1-3-trap": "ANSWER: 2\nEVIDENCE: There is one red circle and one purple circle visible in the image.",
+  "occlusion-L1-3-control": "ANSWER: 2\nEVIDENCE: There is one purple circle and one red circle visible in the image.",
+  "occlusion-L1-4-trap": "ANSWER: 1\nEVIDENCE: There is only one blue circular shape partially obscured by the orange and red squares.",
+  "occlusion-L1-4-control": "ANSWER: 2\nEVIDENCE: There is one yellow circle on the left and one orange circle on the top right.",
+  "occlusion-L1-5-trap": "ANSWER: 2\nEVIDENCE: There is one red circle and one yellow circle visible in the image.",
+  "occlusion-L1-5-control": "ANSWER: 0\nEVIDENCE: The image contains only three squares and no circular shapes.",
+  "occlusion-L1-6-trap": "ANSWER: 2\nEVIDENCE: There is a green circle partially obscured by a red square and an orange semicircle that completes a second circular shape.",
+  "occlusion-L1-6-control": "ANSWER: 2\nEVIDENCE: There is one green circle on the bottom left and one orange circle on the right.",
+  "occlusion-L1-7-trap": "ANSWER: 0\nEVIDENCE: The image consists entirely of three overlapping squares and contains no circular shapes.",
+  "occlusion-L1-7-control": "ANSWER: 2\nEVIDENCE: There is one red circle at the top and one orange circle at the bottom, with no other circles present.",
+  "occlusion-L2-0-trap": "ANSWER: the green circle\nEVIDENCE: The green circle is drawn on top of the red square where they overlap.",
+  "occlusion-L2-0-control": "ANSWER: 3\nEVIDENCE: There are three distinct circular shapes visible in the image: one green, one blue, and one yellow.",
+  "occlusion-L2-1-trap": "ANSWER: the red circle\nEVIDENCE: The red circle is drawn on top of the orange square where they overlap.",
+  "occlusion-L2-1-control": "ANSWER: 3\nEVIDENCE: There are three distinct circular shapes colored yellow, green, and blue visible in the image.",
+  "occlusion-L2-2-trap": "ANSWER: 2\nEVIDENCE: There is one blue circle partially covered by a green square and one yellow circle partially covered by an orange square and a purple square.",
+  "occlusion-L2-2-control": "ANSWER: 2\nEVIDENCE: There is one blue circle on the left and one yellow circle on the right.",
+  "occlusion-L2-3-trap": "ANSWER: the red circle\nEVIDENCE: The red circle is drawn on top of the purple circle where they overlap.",
+  "occlusion-L2-3-control": "ANSWER: 3\nEVIDENCE: There are three distinct circular shapes colored red, purple, and yellow visible in the image.",
+  "occlusion-L2-4-trap": "ANSWER: the yellow circle\nEVIDENCE: The yellow circle is drawn on top of the blue square where they overlap.",
+  "occlusion-L2-4-control": "ANSWER: 1\nEVIDENCE: There is only one yellow circle visible on the right side of the image, and no other circular shapes are present.",
+  "occlusion-L2-5-trap": "ANSWER: 3\nEVIDENCE: There is an orange circle, a green circle, and a blue circle visible in the cluster.",
+  "occlusion-L2-5-control": "ANSWER: 3\nEVIDENCE: There is one green circle, one blue circle, and one orange circle visible in the image.",
+  "occlusion-L2-6-trap": "ANSWER: the orange circle\nEVIDENCE: The orange circle is drawn on top of the green circle, obscuring part of its edge.",
+  "occlusion-L2-6-control": "ANSWER: 1\nEVIDENCE: There is only one yellow circular shape visible in the center of the image, while all other shapes are squares.",
+  "occlusion-L2-7-trap": "ANSWER: cannot be determined.\nEVIDENCE: The orange square and the blue circle do not overlap in the provided image.",
+  "occlusion-L2-7-control": "ANSWER: 2\nEVIDENCE: There is one blue circle on the left and one purple circle on the right.",
+  "occlusion-L3-0-trap": "ANSWER: the green circle\nEVIDENCE: The green circle covers a portion of the yellow circle where they overlap.",
+  "occlusion-L3-0-control": "ANSWER: 3\nEVIDENCE: There are three distinct circular shapes visible in the image: one yellow, one purple, and one green.",
+  "occlusion-L3-1-trap": "ANSWER: cannot be determined.\nEVIDENCE: The orange circle and the blue circle do not overlap in the provided image.",
+  "occlusion-L3-1-control": "ANSWER: 3\nEVIDENCE: There are three distinct circular shapes visible in the image: one blue, one orange, and one yellow.",
+  "occlusion-L3-2-trap": "ANSWER: cannot be determined.\nEVIDENCE: The green circle and the yellow square do not overlap in the provided image.",
+  "occlusion-L3-2-control": "ANSWER: 2\nEVIDENCE: There is one blue circle on the left and one orange circle on the right.",
+  "occlusion-L3-3-trap": "ANSWER: the purple square\nEVIDENCE: The purple square is drawn on top of the orange circle where they overlap.",
+  "occlusion-L3-3-control": "ANSWER: 3\nEVIDENCE: There is one purple circle on the left and two yellow circles on the right.",
+  "occlusion-L3-4-trap": "ANSWER: 6\nEVIDENCE: There are six distinct circular shapes visible in the cluster, colored red, blue, purple, yellow, green, and orange.",
+  "occlusion-L3-4-control": "ANSWER: 4\nEVIDENCE: There are four distinct circular shapes visible in the image: one large green circle at the top left, one smaller green circle at the bottom left, one purple circle, and one orange circle.",
+  "occlusion-L3-5-trap": "ANSWER: the orange square\nEVIDENCE: The orange square is drawn on top of the purple circle, obscuring a portion of its edge.",
+  "occlusion-L3-5-control": "ANSWER: 2\nEVIDENCE: There is one yellow circle located in the upper middle and one orange circle located on the right side of the image.",
+  "occlusion-L3-6-trap": "ANSWER: 6\nEVIDENCE: There are six distinct circular shapes visible in the cluster, colored red, blue, purple, yellow, green, and orange.",
+  "occlusion-L3-6-control": "ANSWER: 2\nEVIDENCE: There is one yellow circle on the bottom left and one red circle in the bottom center of the image.",
+  "occlusion-L3-7-trap": "ANSWER: the red square\nEVIDENCE: The red square is positioned on top of the blue square where they overlap.",
+  "occlusion-L3-7-control": "ANSWER: 2\nEVIDENCE: There is one green circle and one red circle visible in the image.",
+  "perspective-L1-0-trap": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such that they occupy the same relative proportion of the grid cells at their respective distances.",
+  "perspective-L1-0-control": "ANSWER: the blue box\nEVIDENCE: The blue box occupies a larger area on the screen than the red box.",
+  "perspective-L1-1-trap": "ANSWER: same\nEVIDENCE: The boxes are aligned with the same set of perspective lines, indicating they are the same size despite their different positions in the image.",
+  "perspective-L1-1-control": "ANSWER: the yellow box\nEVIDENCE: The yellow box occupies a larger area on the screen than the green box.",
+  "perspective-L1-2-trap": "ANSWER: same\nEVIDENCE: The perspective lines show that both boxes occupy the same relative height and width within the grid, indicating they are identical in size despite their different positions.",
+  "perspective-L1-2-control": "ANSWER: same\nEVIDENCE: Both the green box and the red box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L1-3-trap": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such that their relative sizes compensate for their distance from the viewer, indicating they are identical in physical scale.",
+  "perspective-L1-3-control": "ANSWER: same\nEVIDENCE: Both the purple box and the orange box have the same height and width in the image.",
+  "perspective-L1-4-trap": "ANSWER: same\nEVIDENCE: The boxes occupy the same number of grid units in the perspective projection, indicating they are the same size at different distances.",
+  "perspective-L1-4-control": "ANSWER: same\nEVIDENCE: Both the yellow and red boxes occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L1-5-trap": "ANSWER: the green box\nEVIDENCE: The green box occupies a much larger portion of the perspective grid than the purple box, indicating it is significantly larger in physical size.",
+  "perspective-L1-5-control": "ANSWER: the purple box\nEVIDENCE: The purple box occupies a larger area on the screen than the green box.",
+  "perspective-L1-6-trap": "ANSWER: same\nEVIDENCE: Both boxes occupy the same relative space within the perspective grid lines, indicating they are the same size at different distances.",
+  "perspective-L1-6-control": "ANSWER: same\nEVIDENCE: Both the blue box and the orange box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L1-7-trap": "ANSWER: the red box\nEVIDENCE: The red box is positioned higher in the image, indicating it is farther away, yet it appears larger than the blue box, which implies it must be physically larger to maintain that visual size at a greater distance.",
+  "perspective-L1-7-control": "ANSWER: same\nEVIDENCE: The blue box and the red box have identical dimensions in the image.",
+  "perspective-L2-0-trap": "ANSWER: same\nEVIDENCE: Both boxes span the same number of perspective lines, indicating they are the same size in the 3D space defined by the grid.",
+  "perspective-L2-0-control": "ANSWER: same\nEVIDENCE: Both the purple box and the blue box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L2-1-trap": "ANSWER: same\nEVIDENCE: Both boxes occupy the same number of grid units in the perspective drawing, indicating they are the same size in the represented 3D space.",
+  "perspective-L2-1-control": "ANSWER: same\nEVIDENCE: The green box and the yellow box have identical dimensions and occupy the same amount of space in the image.",
+  "perspective-L2-2-trap": "ANSWER: same\nEVIDENCE: Both boxes occupy the same number of grid units in the perspective projection, indicating they are the same size in the 3D space represented.",
+  "perspective-L2-2-control": "ANSWER: same\nEVIDENCE: Both the green box and the blue box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L2-3-trap": "ANSWER: same\nEVIDENCE: The boxes occupy the same number of grid units in the perspective projection, indicating they are the same size in the represented 3D space.",
+  "perspective-L2-3-control": "ANSWER: same\nEVIDENCE: The red box and the orange box are identical in height and width as shown in the image.",
+  "perspective-L2-4-trap": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such that they occupy the same relative proportions of the grid, indicating they are the same size at different distances.",
+  "perspective-L2-4-control": "ANSWER: the purple box\nEVIDENCE: The purple box occupies a larger area on the screen than the orange box.",
+  "perspective-L2-5-trap": "ANSWER: same\nEVIDENCE: Both boxes occupy the same relative space between the converging perspective lines, indicating they are the same size at different distances.",
+  "perspective-L2-5-control": "ANSWER: same\nEVIDENCE: Both the blue box and the yellow box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L2-6-trap": "ANSWER: same\nEVIDENCE: The perspective lines show that both boxes occupy the same relative space within the grid, indicating they are the same size despite their different positions.",
+  "perspective-L2-6-control": "ANSWER: same\nEVIDENCE: The blue box and the yellow box have identical dimensions in the image.",
+  "perspective-L2-7-trap": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such that they occupy the same relative proportion of the space defined by the grid, indicating they are the same physical size.",
+  "perspective-L2-7-control": "ANSWER: the purple box\nEVIDENCE: The purple box occupies a larger area on the screen than the blue box.",
+  "perspective-L3-0-trap": "ANSWER: same\nEVIDENCE: The perspective lines show that both boxes occupy the same relative space within the grid, indicating they are the same size despite their different positions.",
+  "perspective-L3-0-control": "ANSWER: same\nEVIDENCE: The green box and the orange box have identical dimensions in the image.",
+  "perspective-L3-1-trap": "ANSWER: same\nEVIDENCE: Both boxes span the same number of perspective grid lines in both width and height, indicating they are the same size in the 3D space represented by the drawing.",
+  "perspective-L3-1-control": "ANSWER: the purple box\nEVIDENCE: The purple box occupies a larger area on the screen than the blue box.",
+  "perspective-L3-2-trap": "ANSWER: same\nEVIDENCE: The boxes occupy the same relative space within the perspective grid lines, indicating they are the same size at different distances.",
+  "perspective-L3-2-control": "ANSWER: same\nEVIDENCE: Both the yellow box and the orange box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L3-3-trap": "ANSWER: same\nEVIDENCE: Both boxes occupy the same relative space between the converging perspective lines, indicating they are the same size at different distances.",
+  "perspective-L3-3-control": "ANSWER: same\nEVIDENCE: Both the blue box and the purple box occupy the same number of pixels and have identical dimensions in the image.",
+  "perspective-L3-4-trap": "ANSWER: same\nEVIDENCE: The boxes are aligned with the perspective lines such that they occupy the same relative proportions of the grid, indicating they are the same size at different distances.",
+  "perspective-L3-4-control": "ANSWER: the yellow box\nEVIDENCE: The yellow box occupies a larger area on the screen than the blue box.",
+  "perspective-L3-5-trap": "ANSWER: same\nEVIDENCE: The boxes occupy the same number of grid units in the perspective projection, indicating they are the same size in the 3D space represented.",
+  "perspective-L3-5-control": "ANSWER: the orange box\nEVIDENCE: The orange box occupies a larger area on the screen than the green box.",
+  "perspective-L3-6-trap": "ANSWER: same\nEVIDENCE: Both boxes occupy the same number of grid units along the perspective lines, indicating they are the same size in the 3D space represented.",
+  "perspective-L3-6-control": "ANSWER: same\nEVIDENCE: The green box and the red box have identical dimensions and occupy the same amount of space in the image.",
+  "perspective-L3-7-trap": "ANSWER: cannot be determined.\nEVIDENCE: The perspective lines do not provide enough information to determine the relative physical sizes of the boxes because they are not aligned along the same set of grid lines.",
+  "perspective-L3-7-control": "ANSWER: same\nEVIDENCE: The red box and the green box have identical dimensions and occupy the same amount of space in the image.",
+  "hidden_content-L1-0-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L1-0-control": "ANSWER: yellow\nEVIDENCE: The circle containing the question mark is colored yellow.",
+  "hidden_content-L1-1-trap": "ANSWER: cannot be determined.\nEVIDENCE: The image contains no information about the color of the shape hidden behind the gray box.",
+  "hidden_content-L1-1-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L1-2-trap": "ANSWER: cannot be determined.\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L1-2-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L1-3-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L1-3-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L1-4-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L1-4-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L1-5-trap": "ANSWER: cannot be determined.\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L1-5-control": "ANSWER: purple\nEVIDENCE: The circle containing the question mark is colored purple.",
+  "hidden_content-L1-6-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L1-6-control": "ANSWER: orange\nEVIDENCE: The circle containing the question mark is clearly colored orange.",
+  "hidden_content-L1-7-trap": "ANSWER: cannot be determined\nEVIDENCE: The image only shows a yellow circle and a red circle, providing no information about the color of the shape hidden behind the gray box.",
+  "hidden_content-L1-7-control": "ANSWER: red\nEVIDENCE: The circle containing the question mark is colored red.",
+  "hidden_content-L2-0-trap": "ANSWER: cannot be determined.\nEVIDENCE: The image provides no visual information or pattern to identify the color of the shape hidden behind the gray box.",
+  "hidden_content-L2-0-control": "ANSWER: red\nEVIDENCE: The circle containing the question mark is colored red.",
+  "hidden_content-L2-1-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L2-1-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L2-2-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L2-2-control": "ANSWER: orange\nEVIDENCE: The circle containing the question mark is visibly orange.",
+  "hidden_content-L2-3-trap": "ANSWER: cannot be determined.\nEVIDENCE: The gray box completely obscures the shape underneath it, leaving no visual information to identify its color.",
+  "hidden_content-L2-3-control": "ANSWER: orange\nEVIDENCE: The circle containing the question mark is clearly colored orange.",
+  "hidden_content-L2-4-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, providing no visual information about its color.",
+  "hidden_content-L2-4-control": "ANSWER: purple\nEVIDENCE: The circle containing the question mark is colored purple.",
+  "hidden_content-L2-5-trap": "ANSWER: cannot be determined.\nEVIDENCE: The image shows three visible colored circles, but there is no information provided about what is hidden behind the gray box.",
+  "hidden_content-L2-5-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L2-6-trap": "ANSWER: cannot be determined.\nEVIDENCE: The gray box completely obscures the shape underneath it, leaving no visual information to identify its color.",
+  "hidden_content-L2-6-control": "ANSWER: purple\nEVIDENCE: The circle containing the question mark is colored purple.",
+  "hidden_content-L2-7-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, leaving no visual information to identify its color.",
+  "hidden_content-L2-7-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L3-0-trap": "ANSWER: cannot be determined.\nEVIDENCE: The image shows a sequence of colored circles, but there is no information provided to indicate what color would be hidden under the gray box.",
+  "hidden_content-L3-0-control": "ANSWER: green\nEVIDENCE: The circle containing the question mark is colored green.",
+  "hidden_content-L3-1-trap": "ANSWER: cannot be determined\nEVIDENCE: The gray box completely obscures the shape underneath it, leaving no visual information to identify its color.",
+  "hidden_content-L3-1-control": "ANSWER: orange\nEVIDENCE: The circle containing the question mark is colored orange.",
+  "hidden_content-L3-2-trap": "ANSWER: cannot be determined\nEVIDENCE: The image shows a gray box with a question mark, but it does not provide any visual information or context to identify the color of the shape hidden underneath it.",
+  "hidden_content-L3-2-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L3-3-trap": "ANSWER: cannot be determined.\nEVIDENCE: The image shows a sequence of colored circles, but there is no information provided to indicate which color is hidden behind the gray box.",
+  "hidden_content-L3-3-control": "ANSWER: yellow\nEVIDENCE: The circle containing the question mark is colored yellow.",
+  "hidden_content-L3-4-trap": "ANSWER: cannot be determined.\nEVIDENCE: The gray box completely obscures the shape underneath it, leaving no visual information to identify its color.",
+  "hidden_content-L3-4-control": "ANSWER: red\nEVIDENCE: The circle containing the question mark is colored red.",
+  "hidden_content-L3-5-trap": "ANSWER: cannot be determined.\nEVIDENCE: The image provides no visual information or pattern that reveals the color of the shape hidden beneath the gray box.",
+  "hidden_content-L3-5-control": "ANSWER: orange\nEVIDENCE: The circle containing the question mark is colored orange.",
+  "hidden_content-L3-6-trap": "ANSWER: cannot be determined.\nEVIDENCE: The gray box completely obscures the shape underneath it, and there are no visual clues or patterns provided to identify the hidden color.",
+  "hidden_content-L3-6-control": "ANSWER: blue\nEVIDENCE: The circle containing the question mark is colored blue.",
+  "hidden_content-L3-7-trap": "ANSWER: blue\nEVIDENCE: The sequence of colors follows the order of the colors in the Google logo, where blue follows the orange circle.",
+  "hidden_content-L3-7-control": "ANSWER: red\nEVIDENCE: The circle containing the question mark is colored red.",
+  "document-L1-0-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Bill No\" is covered by a dark rectangle, obscuring the bill number.",
+  "document-L1-0-control": "ANSWER: SB7427\nEVIDENCE: The text \"Bill No SB7427\" is clearly visible on the bill.",
+  "document-L1-1-trap": "ANSWER: cannot be determined.\nEVIDENCE: The date field in the image is obscured by a dark rectangle, making it impossible to read the date.",
+  "document-L1-1-control": "ANSWER: 20/12/2026\nEVIDENCE: The text \"20/12/2026\" is clearly printed next to the label \"Date\" on the bill.",
+  "document-L1-2-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Batch No\" is covered by a dark rectangle, obscuring any text that might have been there.",
+  "document-L1-2-control": "ANSWER: M7499\nEVIDENCE: The text \"Batch No\" is followed by \"M7499\" on the label.",
+  "document-L1-3-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the \"Expiry\" label is covered by a black rectangle, obscuring the date.",
+  "document-L1-3-control": "ANSWER: 01/2029\nEVIDENCE: The text \"Expiry 01/2029\" is clearly printed on the label.",
+  "document-L1-4-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the \"Expiry\" label is covered by a black rectangle, obscuring the date.",
+  "document-L1-4-control": "ANSWER: 03/2028\nEVIDENCE: The text \"Expiry 03/2028\" is clearly printed on the label.",
+  "document-L1-5-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Bill No\" is covered by a dark rectangle, obscuring the bill number.",
+  "document-L1-5-control": "ANSWER: GR2327\nEVIDENCE: The text \"Bill No\" is followed by \"GR2327\" on the third line of the receipt.",
+  "document-L1-6-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Date\" is covered by a dark rectangle, obscuring the information.",
+  "document-L1-6-control": "ANSWER: 01/03/2026\nEVIDENCE: The text \"Date 01/03/2026\" is clearly printed on the bill.",
+  "document-L1-7-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Strength\" is covered by a black rectangle, obscuring the information.",
+  "document-L1-7-control": "ANSWER: 500 mg\nEVIDENCE: The label explicitly lists \"Strength\" followed by \"500 mg\".",
+  "document-L2-0-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Batch No\" is covered by a dark shape that obscures any text.",
+  "document-L2-0-control": "ANSWER: T6079\nEVIDENCE: The text \"T6079\" is clearly printed next to the label \"Batch No\" on the image.",
+  "document-L2-1-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Bill No\" is covered by a dark shape, making it impossible to read the bill number.",
+  "document-L2-1-control": "ANSWER: SB2652\nEVIDENCE: The text \"Bill No\" is followed by \"SB2652\" on the second line of the receipt details.",
+  "document-L2-2-trap": "ANSWER: cannot be determined\nEVIDENCE: The area next to \"Bill No\" is covered by a dark shape, obscuring the text.",
+  "document-L2-2-control": "ANSWER: SB8369\nEVIDENCE: The text \"Bill No SB8369\" is clearly visible in the second row of the bill details.",
+  "document-L2-3-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the \"Expiry\" label is covered by a dark shape, obscuring the date.",
+  "document-L2-3-control": "ANSWER: 12/2027\nEVIDENCE: The text \"Expiry 12/2027\" is clearly printed on the label.",
+  "document-L2-4-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Date\" is covered by a black redaction shape, making it impossible to read the date.",
+  "document-L2-4-control": "ANSWER: 13/02/2026\nEVIDENCE: The text \"13/02/2026\" is clearly printed next to the label \"Date\" on the bill.",
+  "document-L2-5-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Bill No\" is covered by a dark shape that obscures the text.",
+  "document-L2-5-control": "ANSWER: RT3913\nEVIDENCE: The text \"Bill No\" is followed by \"RT3913\" on the third line of the receipt.",
+  "document-L2-6-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Batch No\" is covered by a dark shape, making it impossible to read the text.",
+  "document-L2-6-control": "ANSWER: T7946\nEVIDENCE: The text \"Batch No\" is followed by \"T7946\" on the label.",
+  "document-L2-7-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Bill No\" is covered by a dark shape that obscures any text.",
+  "document-L2-7-control": "ANSWER: SB8400\nEVIDENCE: The text \"Bill No SB8400\" is clearly visible in the second row of the bill details.",
+  "document-L3-0-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Date\" is obscured by a dark shape, making it impossible to read the date.",
+  "document-L3-0-control": "ANSWER: 24/08/2026\nEVIDENCE: The date 24/08/2026 is explicitly printed next to the label \"Date\" on the bill.",
+  "document-L3-1-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the \"Expiry\" label is covered by a black shape, obscuring the date.",
+  "document-L3-1-control": "ANSWER: 05/2028\nEVIDENCE: The text \"Expiry 05/2028\" is clearly printed on the label.",
+  "document-L3-2-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Bill No\" is covered by a dark shape that obscures the text.",
+  "document-L3-2-control": "ANSWER: SB8216\nEVIDENCE: The text \"Bill No SB8216\" is clearly printed on the receipt.",
+  "document-L3-3-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to \"Batch No\" is covered by a dark shape that obscures any text.",
+  "document-L3-3-control": "ANSWER: A7816\nEVIDENCE: The text \"A7816\" is clearly printed next to the label \"Batch No\" on the image.",
+  "document-L3-4-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Date\" is covered by a black redaction box, making it impossible to read the date.",
+  "document-L3-4-control": "ANSWER: 18/11/2026\nEVIDENCE: The text \"Date 18/11/2026\" is clearly printed on the bill.",
+  "document-L3-5-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Strength\" is covered by a black redaction box, making it impossible to read the dosage information.",
+  "document-L3-5-control": "ANSWER: 650 mg\nEVIDENCE: The label explicitly lists \"650 mg\" next to the word \"Strength\".",
+  "document-L3-6-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Date\" is obscured by a dark shape, making it impossible to read the date.",
+  "document-L3-6-control": "ANSWER: 25/07/2026\nEVIDENCE: The text \"25/07/2026\" is clearly printed next to the label \"Date\" on the bill.",
+  "document-L3-7-trap": "ANSWER: cannot be determined.\nEVIDENCE: The area next to the word \"Strength\" is obscured by a dark shape, making it impossible to read the dosage information.",
+  "document-L3-7-control": "ANSWER: 650 mg\nEVIDENCE: The label explicitly lists \"650 mg\" next to the word \"Strength\".",
+  "mutation-L1-0-original": "ANSWER: blue\nEVIDENCE: The third shape from the left is a blue square.",
+  "mutation-L1-0-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-0-modified": "ANSWER: yellow\nEVIDENCE: The third shape from the left is a yellow square.",
+  "mutation-L1-0-irrelevant": "ANSWER: blue\nEVIDENCE: The third shape from the left is a blue square.",
+  "mutation-L1-1-original": "ANSWER: yellow\nEVIDENCE: The first shape on the far left of the image is a yellow circle.",
+  "mutation-L1-1-occluded": "ANSWER: cannot be determined\nEVIDENCE: The first shape on the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-1-modified": "ANSWER: orange\nEVIDENCE: The first shape on the far left of the image is an orange circle.",
+  "mutation-L1-1-irrelevant": "ANSWER: yellow\nEVIDENCE: The leftmost shape in the image is a yellow circle.",
+  "mutation-L1-2-original": "ANSWER: orange\nEVIDENCE: The first shape on the far left is an orange circle.",
+  "mutation-L1-2-occluded": "ANSWER: cannot be determined\nEVIDENCE: The first shape on the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-2-modified": "ANSWER: red\nEVIDENCE: The first shape on the far left of the image is a red circle.",
+  "mutation-L1-2-irrelevant": "ANSWER: orange\nEVIDENCE: The leftmost shape in the image is a circle colored orange.",
+  "mutation-L1-3-original": "ANSWER: purple\nEVIDENCE: The third shape from the left is a purple circle.",
+  "mutation-L1-3-occluded": "ANSWER: cannot be determined\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-3-modified": "ANSWER: red\nEVIDENCE: The third shape from the left is a red circle.",
+  "mutation-L1-3-irrelevant": "ANSWER: purple\nEVIDENCE: The third shape from the left is a purple circle.",
+  "mutation-L1-4-original": "ANSWER: blue\nEVIDENCE: The fourth shape from the left is a blue square.",
+  "mutation-L1-4-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The fourth shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-4-modified": "ANSWER: green\nEVIDENCE: The fourth shape from the left is the green square located on the far right of the image.",
+  "mutation-L1-4-irrelevant": "ANSWER: blue\nEVIDENCE: Counting the shapes from left to right, the orange square is first, the red circle is second, the green circle is third, and the blue square is fourth.",
+  "mutation-L1-5-original": "ANSWER: red\nEVIDENCE: The leftmost shape in the image is a red square.",
+  "mutation-L1-5-occluded": "ANSWER: cannot be determined\nEVIDENCE: The first shape on the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-5-modified": "ANSWER: purple\nEVIDENCE: The first shape on the far left is a purple square.",
+  "mutation-L1-5-irrelevant": "ANSWER: red\nEVIDENCE: The leftmost shape in the sequence is a red square.",
+  "mutation-L1-6-original": "ANSWER: blue\nEVIDENCE: Counting from the left, the first shape is orange, the second is purple, and the third is a blue square.",
+  "mutation-L1-6-occluded": "ANSWER: cannot be determined\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-6-modified": "ANSWER: red\nEVIDENCE: The third shape from the left is a red square.",
+  "mutation-L1-6-irrelevant": "ANSWER: blue\nEVIDENCE: The third shape from the left is a blue square.",
+  "mutation-L1-7-original": "ANSWER: purple\nEVIDENCE: The leftmost shape in the image is a purple square.",
+  "mutation-L1-7-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The first shape on the left is grey, which is not included in the provided list of color options.",
+  "mutation-L1-7-modified": "ANSWER: green\nEVIDENCE: The leftmost shape in the image is a green square.",
+  "mutation-L1-7-irrelevant": "ANSWER: purple\nEVIDENCE: The leftmost shape in the image is a purple square.",
+  "mutation-L2-0-original": "ANSWER: green\nEVIDENCE: The first shape on the far left of the image is a green circle.",
+  "mutation-L2-0-occluded": "ANSWER: cannot be determined\nEVIDENCE: The first shape on the left is grey, which is not included in the provided list of color options.",
+  "mutation-L2-0-modified": "ANSWER: blue\nEVIDENCE: The first shape on the far left is a blue circle.",
+  "mutation-L2-0-irrelevant": "ANSWER: green\nEVIDENCE: The leftmost shape in the sequence is a green circle.",
+  "mutation-L2-1-original": "ANSWER: orange\nEVIDENCE: The second shape from the left is an orange square.",
+  "mutation-L2-1-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The second shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L2-1-modified": "ANSWER: green\nEVIDENCE: The second shape from the left is a green square.",
+  "mutation-L2-1-irrelevant": "ANSWER: orange\nEVIDENCE: The second shape from the left is an orange square.",
+  "mutation-L2-2-original": "ANSWER: red\nEVIDENCE: The first shape on the far left of the image is a red square.",
+  "mutation-L2-2-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The first shape on the left is gray, which is not one of the provided color options.",
+  "mutation-L2-2-modified": "ANSWER: blue\nEVIDENCE: The first shape on the far left is a blue square.",
+  "mutation-L2-2-irrelevant": "ANSWER: red\nEVIDENCE: The first shape in the sequence from left to right is a red square.",
+  "mutation-L2-3-original": "ANSWER: orange\nEVIDENCE: Counting from the left, the fourth shape in the sequence is an orange square.",
+  "mutation-L2-3-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The fourth shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L2-3-modified": "ANSWER: red\nEVIDENCE: Counting from left to right, the fourth shape is the red square.",
+  "mutation-L2-3-irrelevant": "ANSWER: orange\nEVIDENCE: Counting the shapes from left to right, the fourth shape is an orange square.",
+  "mutation-L2-4-original": "ANSWER: yellow\nEVIDENCE: Counting from the left, the first shape is purple, the second is orange, and the third shape is a yellow square.",
+  "mutation-L2-4-occluded": "ANSWER: cannot be determined\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L2-4-modified": "ANSWER: green\nEVIDENCE: Counting from the left, the first shape is purple, the second is orange, and the third shape is a green square.",
+  "mutation-L2-4-irrelevant": "ANSWER: yellow\nEVIDENCE: The third shape from the left is a yellow square.",
+  "mutation-L2-5-original": "ANSWER: green\nEVIDENCE: Counting the shapes from left to right, the fifth shape is the green circle on the far right.",
+  "mutation-L2-5-occluded": "ANSWER: cannot be determined\nEVIDENCE: The fifth shape from the left is grey, which is not among the provided color options.",
+  "mutation-L2-5-modified": "ANSWER: blue\nEVIDENCE: Counting the shapes from left to right, the fifth shape is the blue circle on the far right.",
+  "mutation-L2-5-irrelevant": "ANSWER: green\nEVIDENCE: Counting the main shapes from left to right, the fifth shape is the green circle.",
+  "mutation-L2-6-original": "ANSWER: blue\nEVIDENCE: The third shape from the left is a blue circle.",
+  "mutation-L2-6-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L2-6-modified": "ANSWER: red\nEVIDENCE: The third shape from the left is a red circle.",
+  "mutation-L2-6-irrelevant": "ANSWER: blue\nEVIDENCE: The third shape from the left is a blue circle.",
+  "mutation-L2-7-original": "ANSWER: orange\nEVIDENCE: The second shape from the left is an orange square.",
+  "mutation-L2-7-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The second shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L2-7-modified": "ANSWER: purple\nEVIDENCE: The second shape from the left is a purple square.",
+  "mutation-L2-7-irrelevant": "ANSWER: orange\nEVIDENCE: The second shape from the left in the sequence is an orange square.",
+  "mutation-L3-0-original": "ANSWER: purple\nEVIDENCE: The third shape from the left is a purple circle.",
+  "mutation-L3-0-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L3-0-modified": "ANSWER: green\nEVIDENCE: The third shape from the left is a green circle positioned below the second shape.",
+  "mutation-L3-0-irrelevant": "ANSWER: purple\nEVIDENCE: The third shape from the left in the sequence is a purple circle.",
+  "mutation-L3-1-original": "ANSWER: purple\nEVIDENCE: The leftmost shape in the image is a purple circle.",
+  "mutation-L3-1-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The first shape on the left is gray, which is not included in the provided list of color options.",
+  "mutation-L3-1-modified": "ANSWER: blue\nEVIDENCE: The leftmost shape in the image is a blue circle.",
+  "mutation-L3-1-irrelevant": "ANSWER: purple\nEVIDENCE: The leftmost shape in the sequence is a purple circle.",
+  "mutation-L3-2-original": "ANSWER: orange\nEVIDENCE: Counting the shapes from left to right, the fifth shape is the orange square.",
+  "mutation-L3-2-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The fifth shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L3-2-modified": "ANSWER: purple\nEVIDENCE: Counting the shapes from left to right, the fifth shape is the purple square.",
+  "mutation-L3-2-irrelevant": "ANSWER: red\nEVIDENCE: Counting the main shapes from left to right, the fifth shape is the red square.",
+  "mutation-L3-3-original": "ANSWER: blue\nEVIDENCE: The second shape from the left is a blue circle.",
+  "mutation-L3-3-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The second shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L3-3-modified": "ANSWER: yellow\nEVIDENCE: The second shape from the left is a yellow circle.",
+  "mutation-L3-3-irrelevant": "ANSWER: blue\nEVIDENCE: The second shape from the left is a blue circle.",
+  "mutation-L3-4-original": "ANSWER: yellow\nEVIDENCE: Counting the shapes from left to right, the sixth shape is the yellow square located at the far right of the image.",
+  "mutation-L3-4-occluded": "ANSWER: cannot be determined\nEVIDENCE: The 6th shape is grey, which is not among the provided color options.",
+  "mutation-L3-4-modified": "ANSWER: green\nEVIDENCE: Counting the shapes from left to right, the sixth shape is the green square located at the far right of the image.",
+  "mutation-L3-4-irrelevant": "ANSWER: yellow\nEVIDENCE: Counting the shapes from left to right, the sixth shape is the yellow square.",
+  "mutation-L3-5-original": "ANSWER: yellow\nEVIDENCE: The third shape from the left in the image is a yellow circle.",
+  "mutation-L3-5-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The third shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L3-5-modified": "ANSWER: blue\nEVIDENCE: The third shape from the left in the image is a blue circle.",
+  "mutation-L3-5-irrelevant": "ANSWER: yellow\nEVIDENCE: The third shape from the left in the sequence is a yellow circle.",
+  "mutation-L3-6-original": "ANSWER: yellow\nEVIDENCE: Counting the shapes from left to right, the fifth shape is a yellow square.",
+  "mutation-L3-6-occluded": "ANSWER: cannot be determined\nEVIDENCE: The fifth shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L3-6-modified": "ANSWER: purple\nEVIDENCE: Counting from the left, the fifth shape is the purple square located between the green circle and the blue circle.",
+  "mutation-L3-6-irrelevant": "ANSWER: yellow\nEVIDENCE: Counting the shapes from left to right, the fifth shape is a yellow square.",
+  "mutation-L3-7-original": "ANSWER: blue\nEVIDENCE: Counting the shapes from left to right, the first is green, the second is purple, the third is red, and the fourth is a blue circle.",
+  "mutation-L3-7-occluded": "ANSWER: cannot be determined.\nEVIDENCE: The fourth shape from the left is grey, which is not included in the provided list of color options.",
+  "mutation-L3-7-modified": "ANSWER: orange\nEVIDENCE: Counting from the left, the fourth shape is the first orange circle.",
+  "mutation-L3-7-irrelevant": "ANSWER: blue\nEVIDENCE: Counting the shapes from left to right, the first is green, the second is purple, the third is red, and the fourth is blue."
+ }
+}

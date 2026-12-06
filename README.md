@@ -52,8 +52,21 @@ Unanswerable and ambiguous visual questions, and checking generated answers, are
 4. **Retake prompt**: blur, glare or a cut-off corner triggers "retake" before reading.
 SeeProof is the testing step that tells you whether such fixes help.
 
+## Results (real models, free Gemini API, temperature 0, one run each)
+Live demo: https://amruthak-bot.github.io/seeproof/  |  Code: https://github.com/amruthak-bot/seeproof
+
+| Model | Question set | n | Accuracy (95% range) | Right for the right reason | Unsupported assumptions |
+|---|---|---|---|---|---|
+| gemini-3.5-flash-lite | main (seed 11) | 336 | 85.7% (81.6 to 89.1) | 68.4% | 2.8% |
+| gemini-3.1-flash-lite | main (seed 11) | 336 | 86.0% (81.9 to 89.3) | 69.2% | 1.4% |
+| gemini-3.5-flash-lite | fresh (seed 22, `data_fresh/`) | 252 | 83.3% (78.2 to 87.4) | 62.4% | 3.7% |
+
+Baselines on the main set (not real AI): oracle 100% (checks the scorer), first-glance 11% (simulated, always follows the trap), always-abstain 21.4%.
+Both models do worse as difficulty rises (about 96% at level 1, 77 to 79% at level 3) and are most fooled by perspective traps. Accuracy cost of the trap on perspective scenes: 66.7 points (3.5-flash-lite) and 70.8 points (3.1-flash-lite) on the main set.
+Not completed: gemini-3.5-flash (free quota ran out after about 22 questions), gemini-3.1-flash-lite on the fresh set (quota ran out at 152 of 252, not reported), gemini-3.8-flash and gemma (timeouts). Partial prediction files in `data/` and `data_fresh/` are kept only for transparency and are not results.
+
 ## Honest limits
 - Synthetic, simple scenes on purpose: the truth is certain, real photos are messier.
-- Shipped results are baselines only: `oracle` checks the scorer, `glance` is a simulated perceiver that always falls for the trap, `abstain` hedges everything. No real AI model results are included. The OpenAI-compatible adapter is written but was not run against a live model.
+- Real results come from two small Gemini models, one run each (plus one run on a fresh set). They are indicative, not a ranking, and do not cover other models or real photos. `oracle` checks the scorer, `glance` is a simulated perceiver that always falls for the trap, `abstain` hedges everything.
 - Related work exists on unanswerable and ambiguous visual questions (for example MoHoBench, UNK-VQA, SpatialUncertain). This project does not claim to invent that idea. Its contribution is a small, configurable generator with controlled twins and mutations, image-level validation, and evidence-grounding scoring.
 - Perspective questions state the rule used (flat floor, higher means farther).
